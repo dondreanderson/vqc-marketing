@@ -94,7 +94,8 @@
       </div>
 
       <div class="header-cta header-cta-v1">
-        <button class="btn ghost btn-header-ghost" onclick="location.href='./contact.html'">Book Demo</button><button class="btn primary btn-header-primary" onclick="location.href='./contact.html'">Start Free Pilot</button>
+        <a class="btn ghost btn-header-ghost" href="https://app.vu-qc.com/login">Log In</a>
+        <a class="btn primary btn-header-primary" href="https://app.vu-qc.com/register?plan=trial">Start Free Pilot</a>
       </div>
 
       <button class="mobile-menu-btn mobile-menu-btn-v1" data-toggle-mobile aria-expanded="false" aria-controls="mobileNav">Menu</button>
@@ -131,8 +132,8 @@
         <strong>Ready to elevate quality control?</strong>
         <p>Book a demo or start a free pilot today.</p>
         <div class="mega-cta-actions">
-          <button class="btn ghost btn-header-ghost" data-open-demo="demoModal">Book Demo</button>
-          <button class="btn primary btn-header-primary" data-open-demo="demoModal">Start Free Pilot</button>
+          <a class="btn ghost btn-header-ghost" href="https://app.vu-qc.com/login">Log In</a>
+          <a class="btn primary btn-header-primary" href="https://app.vu-qc.com/register?plan=trial">Start Free Pilot</a>
         </div>
         <a href="./security.html" style="margin-top:8px;font-size:12px;color:rgba(148,163,184,0.8)">Security<span style="margin-left:6px;color:rgba(148,163,184,0.5)">Trust &amp; compliance</span></a>
       </div>
@@ -150,6 +151,8 @@
     <a href="./global-support.html">Global Support</a>
     <a href="./resources.html">Resources</a>
     <a href="./contact.html">Contact</a>
+    <a href="https://app.vu-qc.com/login" style="color:#93c5fd;font-weight:700">Log In &rarr;</a>
+    <a href="https://app.vu-qc.com/register?plan=trial" style="color:#6ee7b7;font-weight:700">Start Free Pilot &rarr;</a>
     <div class="mobile-global-inline">Global: <span id="mobileRegionValue">United States</span> · <span id="mobileLangValue">EN</span> · <span id="mobileCurrencyValue">USD</span></div>
   </div>
 </header>
@@ -160,14 +163,15 @@
 <!-- ====== HERO ====== -->
 <section class="pricing-hero">
 <div class="container">
-<span class="eyebrow">Value-based pricing for construction intelligence</span>
+<span class="eyebrow">Unified workspace pricing &middot; Zero per-seat tax on external collaborators</span>
 <h1>Plans That Scale With Your Projects</h1>
-<p class="lead">Start with one real project. See what VU-QC finds in your contracts, drawings, schedules, RFIs, obligations, risks, field quality records, and surety readiness data before you commit.</p>
+<p class="lead">Start with one real project. Invite external OEM suppliers, Magic-Link field inspectors, witnesses, DCMA QARs, and Owner viewers at $0 extra seat cost across Professional and EPC tiers.</p>
 <div class="hero-actions">
-<a class="btn primary lg" href="./contact.html">Start Free Pilot</a>
+<a class="btn primary lg" href="https://app.vu-qc.com/register?plan=trial">Start 14-Day Free Pilot</a>
 <a class="btn secondary lg" href="./contact.html">Book Pricing Call</a>
+<a class="btn ghost lg" href="https://app.vu-qc.com/login" style="border:1px solid rgba(255,255,255,0.22);color:#fff">App Login</a>
 </div>
-<p class="plan-note">VU-QC pricing is built around project risk, document workload, AI analysis depth, schedule risk visibility, field quality execution, surety readiness, implementation support, and enterprise-grade reliability — not just user seats.</p>
+<p class="plan-note">Price by Workspace Tier (Active Projects + Core Internal Seats + Monthly AI Analysis Credits) — eliminating per-seat penalties when collaborating with subcontractors, suppliers, and owners.</p>
 </div>
 </section>
 
@@ -176,10 +180,10 @@
 <div class="container">
 <div class="pricing-controls" id="pricingControls">
 <div class="billing-toggle">
-<button class="active" data-billing="monthly">Monthly</button>
-<button data-billing="annual">Annual</button>
+<button class="active" data-billing="annual">Annual (Save ~17%)</button>
+<button data-billing="monthly">Monthly</button>
 </div>
-<span class="billing-save" id="billingSave" style="display:none">Save 10%</span>
+<span class="billing-save" id="billingSave" style="display:inline-flex">Save ~17%</span>
 <select id="currencySelect" aria-label="Currency">
 <option value="USD" selected>USD — US Dollar</option>
 <option value="CAD">CAD — Canadian Dollar</option>
@@ -201,382 +205,265 @@
 </select>
 </div>
 
-<!-- ====== PRICING GRID — 6 TIERS ====== -->
+<!-- ====== PRICING GRID — UNIFIED 5 TIERS ====== -->
 <div class="pricing-grid" id="pricingGrid">
 
 <!-- TIER 0 — FREE PROJECT PILOT -->
 <div class="pricing-card">
 <span class="card-badge best">Best First Step</span>
 <h3>Free Project Pilot</h3>
-<p class="card-desc">Upload one real contract or drawing package and see how VU-QC extracts obligations, risks, RFIs, design issues, schedule signals, and document intelligence from your own project data.</p>
-<div class="price"><span class="price-amount" data-price-monthly="0" data-price-annual="0">$0</span></div>
-<div class="price-period">14-day project pilot</div>
-<a class="card-cta dark-cta" href="./contact.html">Start Free Pilot</a>
+<p class="card-desc">Test 1 real contract, IFC drawing set, or PO lot and see what VU-QC surfaces in your own project documents before committing.</p>
+<div class="price"><span class="price-amount" data-price-monthly="0" data-price-annual-mo="0" data-price-annual-yr="0">$0</span></div>
+<div class="price-period">14-day project pilot &middot; No card required</div>
+<a class="card-cta dark-cta" href="https://app.vu-qc.com/register?plan=trial">Start Free Pilot</a>
 <ul class="feature-list">
-<li class="yes">1 project</li>
-<li class="yes">1–2 users</li>
-<li class="yes">14-day access</li>
-<li class="yes">Up to 5 AI analysis credits</li>
-<li class="yes">Contract Intelligence sample run</li>
-<li class="yes">Design Review sample run</li>
-<li class="yes">Basic schedule signal sample if included in pilot scope</li>
-<li class="yes">RFI candidate review</li>
-<li class="yes">Obligation &amp; risk sample extraction</li>
-<li class="yes">Drawing Register preview</li>
-<li class="yes">Watermarked exports</li>
+<li class="yes">1 Active Project</li>
+<li class="yes">Up to 2 Internal Users</li>
+<li class="yes">10 AI Analysis Credits (14 days)</li>
+<li class="yes">Sample Contract Intelligence scan</li>
+<li class="yes">Single-Discipline Design Review sample</li>
+<li class="yes">Obligation, Risk &amp; RFI candidate preview</li>
+<li class="yes">Read-only ITP template preview</li>
+<li class="yes">Watermarked PDF exports</li>
 <li class="yes">No credit card required</li>
 </ul>
-<p class="value-note">For large contracts, full drawing sets, schedule-risk reviews, or surety portfolio reviews, ask about a paid pilot.</p>
+<p class="value-note">Need a turnkey executive review on a large prime contract + IFC set? See our $2,500 48-Hour Deep Audit Pilot below (100% credited to annual plans).</p>
 </div>
 
 <!-- TIER 1 — STARTER -->
 <div class="pricing-card">
 <h3>Starter</h3>
-<p class="card-desc">For teams that need AI-powered contract and drawing review on a small number of projects.</p>
-<div class="price"><span class="price-amount" data-price-monthly="799" data-price-annual="8630">$799</span></div>
-<div class="price-period"><span class="period-label">per month</span></div>
-<a class="card-cta dark-cta" href="./contact.html">Start Starter</a>
+<p class="card-desc">Pre-Con &amp; Lot QA for specialty subcontractors, small OEM/GovCon shops, and boutique engineering teams.</p>
+<div class="price"><span class="price-amount" data-price-monthly="399" data-price-annual-mo="330" data-price-annual-yr="3960">$330</span></div>
+<div class="price-period"><span class="period-label" data-annual-note="per month (billed $3,960/yr)">per month (billed $3,960/yr)</span></div>
+<a class="card-cta dark-cta" data-plan-cta="starter" href="https://app.vu-qc.com/register?plan=starter&amp;billing=annual">Start Starter</a>
 <ul class="feature-list">
-<li class="yes">Up to 3 active projects</li>
-<li class="yes">5 users</li>
-<li class="yes">20 AI analysis credits/month</li>
-<li class="yes">Contract Intelligence — single document</li>
-<li class="yes">Design Review — single discipline</li>
-<li class="yes">RFI Register</li>
-<li class="yes">Obligation Register</li>
-<li class="yes">Risk Register</li>
-<li class="yes">Document Control</li>
-<li class="yes">Source Evidence</li>
-<li class="yes">Basic AI Agent assistance</li>
-<li class="yes">Basic reports</li>
-<li class="yes">Email support</li>
-<li class="no">Schedule Intelligence — not included</li>
-<li class="no">Field Quality Suite — not included</li>
-<li class="no">Surety &amp; Bonding — not included</li>
+<li class="yes">Up to 3 Active Projects</li>
+<li class="yes">5 Internal Users</li>
+<li class="yes">35 AI Analysis Credits / month</li>
+<li class="yes">Single-Contract AI Intelligence (MOD-04)</li>
+<li class="yes">Single-Discipline Design Review (MOD-05)</li>
+<li class="yes">Controlled Document &amp; Drawing Register (MOD-03)</li>
+<li class="yes">Universal Upright Source-Evidence Viewer</li>
+<li class="yes">Technical RFIs (CAR 6-Section + Excel Bulk-Edit Grid)</li>
+<li class="yes">Field Issues, Cat A/B/C Punch Lists &amp; basic NCRs</li>
+<li class="yes">Up to 5 External Magic-Link Lot Inspections / month</li>
+<li class="no">Full ITP/ICL Studio &amp; Hold Gates — Professional+</li>
+<li class="no">OEM FAT Engine &amp; 19-Section Closeout — EPC Growth+</li>
 </ul>
-<p class="value-note">Ideal when one missed issue could cost more than an annual subscription.</p>
+<p class="value-note">Replaces scattered spreadsheets and passive PDF viewers at a fraction of per-seat construction suites.</p>
 </div>
 
-<!-- TIER 2 — PROFESSIONAL CORE -->
+<!-- TIER 2 — PROFESSIONAL -->
 <div class="pricing-card highlighted">
-<span class="card-badge popular">Most Popular</span>
-<h3>Professional Core</h3>
-<p class="card-desc">The full VU-QC project intelligence layer for teams reviewing contracts, drawings, RFIs, risks, obligations, equipment, source evidence, and project quality records.</p>
-<div class="price"><span class="price-amount" data-price-monthly="2999" data-price-annual="32390">$2,999</span></div>
-<div class="price-period"><span class="period-label">per month</span></div>
-<a class="card-cta primary-cta" href="./contact.html">Start Professional Core</a>
+<span class="card-badge popular">Most Popular Self-Serve</span>
+<h3>Professional</h3>
+<p class="card-desc">Field QA &amp; AI Pre-Con for mid-size GCs, specialty EPCs, Federal/DoD Primes, and custom manufacturers.</p>
+<div class="price"><span class="price-amount" data-price-monthly="999" data-price-annual-mo="849" data-price-annual-yr="10188">$849</span></div>
+<div class="price-period"><span class="period-label" data-annual-note="per month (billed $10,188/yr)">per month (billed $10,188/yr)</span></div>
+<a class="card-cta primary-cta" data-plan-cta="professional" href="https://app.vu-qc.com/register?plan=professional&amp;billing=annual">Start Professional</a>
 <ul class="feature-list">
-<li class="yes">Up to 15 active projects</li>
-<li class="yes">25 users</li>
-<li class="yes">125 AI analysis credits/month</li>
-<li class="yes">Full Contract Intelligence</li>
-<li class="yes">Contract Package Upload</li>
-<li class="yes">Exhibit &amp; Package Dependency tracking</li>
-<li class="yes">Multi-discipline Design Review</li>
-<li class="yes">Drawing Register + revision tracking</li>
-<li class="yes">Design Flaw Register</li>
-<li class="yes">Equipment Register</li>
-<li class="yes">RFI Management</li>
-<li class="yes">Obligation &amp; Risk Registers</li>
-<li class="yes">Source Evidence &amp; Audit Trail</li>
-<li class="yes">AI Agent across core modules</li>
-<li class="yes">Basic schedule signals from contracts</li>
-<li class="yes">Basic reports and exports</li>
-<li class="yes">Priority support</li>
-<li class="addon">Full Schedule Intelligence Suite — add-on from $1,500/mo</li>
-<li class="addon">Field Quality Suite — add-on from $1,500/mo</li>
+<li class="yes">Up to 5 Active Projects</li>
+<li class="yes">15 Internal Users</li>
+<li class="yes">110 AI Analysis Credits / month</li>
+<li class="yes"><strong>Unlimited $0 External Magic-Link Inspectors, Witnesses &amp; Viewers</strong></li>
+<li class="yes">Full Multi-Doc Contract Package + Multi-Discipline Design Review</li>
+<li class="yes">Equipment &amp; Asset Tag Register (MOD-06)</li>
+<li class="yes">Ask Alex Context-Aware QA Assistant</li>
+<li class="yes">Full ITP &amp; ICL Studio (MOD-07 v9.1/v3.27): AI ITP generation, G1 Active Blockers, G2 UTC/IANA .ics Booking &amp; 3-Tier Sign-Off</li>
+<li class="yes">Separation-of-Duties Hold &amp; Witness Point Schedule</li>
+<li class="yes">Full NCR &amp; CAPA Register (MOD-14) + Submittal Register</li>
+<li class="yes">SHA-256 Sealed Certificate of Conformance (FAR 52.246-15) PDF</li>
+<li class="addon">OEM FAT &amp; Shipment Lot Release Add-On (+$599/mo)</li>
 </ul>
-<p class="value-note">Best for teams that want VU-QC as the project-level quality intelligence layer across active projects.</p>
+<p class="value-note">Connects AI contract/drawing findings directly into governed field inspections without taxing external witnesses.</p>
 </div>
 
-<!-- TIER 3 — PROFESSIONAL PLUS -->
+<!-- TIER 3 — EPC & INDUSTRIAL GROWTH -->
 <div class="pricing-card quality-card">
-<span class="card-badge quality">Best for Closed-Loop Quality</span>
-<h3>Professional Plus</h3>
-<p class="card-desc">Everything in Professional Core plus Schedule Intelligence and Field Quality workflows for teams that need to connect AI findings to project execution.</p>
-<div class="price"><span class="price-amount" data-price-monthly="5999" data-price-annual="64790">$5,999</span></div>
-<div class="price-period"><span class="period-label">per month</span></div>
-<a class="card-cta primary-cta" href="./contact.html">Start Professional Plus</a>
+<span class="card-badge quality">Flagship Closed-Loop &amp; OEM FAT</span>
+<h3>EPC &amp; Industrial Growth</h3>
+<p class="card-desc">Full closed-loop quality, OEM supply-chain FAT release, and automated closeout for regional EPCs, Solar/BESS/Data Center/Utility builders &amp; multi-plant OEMs.</p>
+<div class="price"><span class="price-amount" data-price-monthly="2499" data-price-annual-mo="2099" data-price-annual-yr="25188">$2,099</span></div>
+<div class="price-period"><span class="period-label" data-annual-note="per month (billed $25,188/yr)">per month (billed $25,188/yr)</span></div>
+<a class="card-cta primary-cta" data-plan-cta="epc_growth" href="https://app.vu-qc.com/register?plan=epc_growth&amp;billing=annual">Start EPC &amp; Industrial</a>
 <ul class="feature-list">
-<li class="yes">Up to 25 active projects</li>
-<li class="yes">50 users</li>
-<li class="yes">225 AI analysis credits/month</li>
-<li class="yes">Everything in Professional Core</li>
-<li class="yes">Schedule Intelligence Suite included</li>
-<li class="yes">Field Quality Suite included</li>
-<li class="yes">ITP / ICL Management</li>
-<li class="yes">Mobile Inspection workflow</li>
-<li class="yes">Punch List Management</li>
-<li class="yes">NCR / CAR / CAPA workflow</li>
-<li class="yes">Closeout tracking</li>
-<li class="yes">Lessons Learned Intelligence</li>
-<li class="yes">AI-generated ITP seed recommendations</li>
-<li class="yes">Schedule milestone tracking</li>
-<li class="yes">RFI delay impact tracking</li>
-<li class="yes">Priority implementation support</li>
-<li class="addon">Full Surety &amp; Bonding Suite — add-on</li>
+<li class="yes">Up to 15 Active Projects</li>
+<li class="yes">35 Internal Users</li>
+<li class="yes">275 AI Analysis Credits / month</li>
+<li class="yes"><strong>Unlimited $0 External OEM Suppliers (MOD-12), 3rd-Party QA Labs &amp; Owner Reps</strong></li>
+<li class="yes">Everything in Professional</li>
+<li class="yes"><strong>Full OEM FAT Engine (MOD-12 Rev 17/Rev07):</strong> 8-Step Prep, Supplier Bulk TRN-### Intake, Alex Spec Verification, Dual Viewer &amp; 4-Gate Shipment Lot Auto-Release</li>
+<li class="yes">Closed-Loop 8D CAR Governance (MOD-11) &amp; Change/Claim Log</li>
+<li class="yes">Automated 19-Section Closeout &amp; Turnover Dossier (MOD-15)</li>
+<li class="yes">Schedule Intelligence Suite &amp; 19-Hop Visual Traceability Graph</li>
+<li class="yes">Inspector Competency Matrix, Standards Register &amp; Lessons Learned AI</li>
+<li class="yes">Multi-Project Executive Health Dashboard, REST API &amp; Webhooks</li>
+<li class="addon">Surety 4C Bond-Readiness Suite — Early Access Add-On (+$750/mo)</li>
 </ul>
-<p class="value-note">Designed for teams that need the full VQC loop: Find it → assign it → schedule it → inspect it → correct it → close it → learn from it.</p>
+<p class="value-note">One prevented defective switchgear/transformer shipment or avoided liquidated-damage day pays for the entire year.</p>
 </div>
 
-<!-- TIER 4 — PORTFOLIO -->
-<div class="pricing-card">
-<span class="card-badge portfolio">For Growing Portfolios</span>
-<h3>Portfolio</h3>
-<p class="card-desc">Portfolio-level visibility across active projects, contract risk, design risk, schedule risk, RFIs, field quality, corrective actions, closeout, and early warning indicators.</p>
-<div class="price"><span class="price-amount" data-price-monthly="8499" data-price-annual="91790">$8,499</span></div>
-<div class="price-period"><span class="period-label">per month</span></div>
-<a class="card-cta dark-cta" href="./contact.html">Talk to Sales</a>
-<ul class="feature-list">
-<li class="yes">Up to 50 active projects</li>
-<li class="yes">100 users</li>
-<li class="yes">400 AI analysis credits/month</li>
-<li class="yes">Everything in Professional Plus</li>
-<li class="yes">Cross-project dashboard</li>
-<li class="yes">Portfolio risk trends</li>
-<li class="yes">Portfolio schedule risk dashboard</li>
-<li class="yes">Portfolio obligation tracking</li>
-<li class="yes">Portfolio RFI trend dashboard</li>
-<li class="yes">Portfolio NCR / CAPA trend dashboard</li>
-<li class="yes">Portfolio field quality trends</li>
-<li class="yes">Surety readiness dashboard — basic</li>
-<li class="yes">AI usage analytics</li>
-<li class="yes">Advanced exports &amp; API access</li>
-<li class="yes">Custom onboarding</li>
-<li class="yes">Quarterly business review</li>
-</ul>
-<p class="value-note">Designed for teams that need visibility across many projects, not just one project dashboard.</p>
-</div>
-
-<!-- TIER 5 — ENTERPRISE / SURETY PARTNER -->
-<div class="pricing-card dark-card">
-<h3>Enterprise / Surety Partner</h3>
-<p class="card-desc">Custom VU-QC deployment for organizations that need portfolio risk intelligence, schedule intelligence, surety readiness, contractor visibility, custom workflows, integrations, governance, and enterprise support.</p>
+<!-- TIER 4 — ENTERPRISE & SURETY PARTNER -->
+<div class="pricing-card dark-card span-two-cols">
+<h3>Enterprise &amp; Surety Partner</h3>
+<p class="card-desc">Tailored multi-entity deployment for National EPCs, Multi-GW Infrastructure Owners, Utilities, Defense Primes, Surety Carriers, and ERP/Procurement Ecosystems.</p>
 <div class="price"><span class="price-amount">Custom</span></div>
-<div class="price-period"><span data-enterprise-price>Starting from $15,000/mo</span></div>
-<a class="card-cta light-cta" href="./contact.html">Schedule Enterprise Call</a>
+<div class="price-period"><span data-enterprise-price>From $5,950/mo ($65,000+/yr)</span></div>
+<a class="card-cta light-cta" href="./contact.html">Schedule Enterprise / Surety Call</a>
 <ul class="feature-list">
-<li class="yes">Unlimited or custom project volume</li>
-<li class="yes">Unlimited or custom users</li>
-<li class="yes">Custom AI analysis volume</li>
-<li class="yes">Everything in Portfolio</li>
-<li class="yes">Full Surety &amp; Bonding Intelligence</li>
-<li class="yes">Full Schedule Intelligence</li>
-<li class="yes">Surety Partner Portal</li>
-<li class="yes">Contractor invite workflow</li>
-<li class="yes">Contractor risk scorecards</li>
-<li class="yes">4C readiness scoring</li>
-<li class="yes">Bond exposure monitoring</li>
-<li class="yes">Early warning alerts</li>
-<li class="yes">Project health scoring</li>
-<li class="yes">Custom AI rule packs</li>
-<li class="yes">Regional compliance packs</li>
-<li class="yes">SSO / SAML</li>
-<li class="yes">Dedicated customer success</li>
-<li class="yes">Custom integrations &amp; API</li>
-<li class="yes">Private deployment options</li>
-<li class="yes">SLA and governance support</li>
+<li class="yes">50+ to Unlimited Active Projects &amp; Internal Users</li>
+<li class="yes">1,000+ Custom Bundled AI Analysis Credits / month</li>
+<li class="yes">Everything in EPC &amp; Industrial Growth</li>
+<li class="yes">Full Surety Partner Portal &amp; 4C Bonding Intelligence</li>
+<li class="yes">Multi-Contractor Invite, Risk Scorecards &amp; Bond Exposure Alerts</li>
+<li class="yes">Claims Defense Cryptographic SHA-256 Evidence Vault</li>
+<li class="yes">High-Volume Headless Quality Engine APIs (Eco-Suite 4 WAWF/DD-250 &amp; Eco-Suite 5 PO Lot Gate)</li>
+<li class="yes">Enterprise Cloud SSO / SAML 2.0 (Entra ID, Google Cloud, AWS IAM)</li>
+<li class="yes">Multi-Entity Owner / EPC / Vendor Workspace Governance</li>
+<li class="yes">Custom Industry, Utility &amp; DoD MIL-STD AI Rule Packs</li>
+<li class="yes">Custom Legal-Hold &amp; Archival Retention Policies</li>
+<li class="yes">Dedicated Customer Success Manager, Custom Onboarding &amp; SLA</li>
 </ul>
-<p class="value-note">Built for organizations where one avoided claim, delay, default, major rework event, or contractor failure can justify the platform.</p>
+<p class="value-note">Built for organizations where portfolio-wide risk visibility, bonding capacity, or supply-chain governance drives multi-million-dollar outcomes.</p>
 </div>
 
 </div><!-- /pricing-grid -->
-<p class="currency-note">Currency conversions are estimates for display only. Final pricing is confirmed in your regional proposal.</p>
+<p class="currency-note">External Magic-Link inspectors, OEM supplier FAT uploaders, and read-only Owner viewers never consume internal paid seats. Currency conversions are display estimates.</p>
 </div>
 </section>
 
 <!-- ====== ADD-ON SUITES ====== -->
 <section class="addons-section">
 <div class="container">
-<span class="eyebrow" style="color:var(--blue)">Add-On Suites</span>
-<h2>Extend VU-QC Beyond Document Intelligence</h2>
-<p class="addons-subtitle">Add schedule risk, field execution, surety readiness, enterprise workflows, and advanced AI.</p>
+<span class="eyebrow" style="color:var(--blue)">Modular Add-Ons &amp; Ecosystem Packs</span>
+<h2>Unlock Specialized Capabilities Without Jumping a Full Tier</h2>
+<p class="addons-subtitle">Add OEM FAT shipment gating, DoD WAWF / FAR 52.246-15 compliance, ERP PO lot release, or Surety 4C readiness onto your workspace.</p>
 <div class="addons-grid">
 
-<!-- Suite 1 — Schedule Intelligence -->
+<!-- Add-On 1 — OEM FAT & Shipment Release -->
 <div class="addon-suite-card">
-<h3>Schedule Intelligence Suite</h3>
-<p class="addon-subtitle">Connect project schedule risk to contracts, drawings, RFIs, equipment, inspections, closeout, and surety readiness.</p>
-<p class="addon-price">From $1,500/month · $16,200/year</p>
-<p class="addon-included"><strong>Included in:</strong> Professional Plus, Portfolio, Enterprise</p>
-<p class="addon-available"><strong>Available as:</strong> Add-on for Professional Core</p>
+<h3>OEM FAT &amp; 4-Gate Shipment Release</h3>
+<p class="addon-subtitle">Full MOD-12 Factory Acceptance Testing &amp; Supplier Transmittal Gate for smaller project portfolios.</p>
+<p class="addon-price">+$599/month</p>
+<p class="addon-included"><strong>Included in:</strong> EPC &amp; Industrial Growth, Enterprise</p>
+<p class="addon-available"><strong>Available as:</strong> Add-on for Professional (&le;5 active projects)</p>
 <ul>
-<li>Contract milestone extraction</li>
-<li>Notice deadline tracking</li>
-<li>Liquidated damages exposure tracking</li>
-<li>Baseline schedule review</li>
-<li>Schedule update comparison</li>
-<li>Contract-to-schedule milestone alignment</li>
-<li>Drawing revision schedule impact</li>
-<li>RFI delay impact tracking</li>
-<li>Long-lead equipment schedule risk</li>
-<li>Inspection readiness timeline</li>
-<li>Schedule risk dashboard &amp; report</li>
+<li>8-Step OEM FAT Preparation &amp; Witness Planning</li>
+<li>Company-isolated Supplier Bulk Upload &amp; TRN-### Receipts</li>
+<li>Alex AI Specification Parameter Verification</li>
+<li>Dual-Revision Source &amp; Marked FAT Report Viewer</li>
+<li>4-Gate Shipment Lot Auto-Release &amp; 6-State Tracking</li>
 </ul>
-<a class="btn primary small" href="./contact.html">Add Schedule Intelligence</a>
+<a class="btn primary small" href="https://app.vu-qc.com/register?plan=professional&amp;billing=annual">Start With Professional</a>
 </div>
 
-<!-- Suite 2 — Field Quality -->
+<!-- Add-On 2 — GovCon WAWF / DD-250 & FAR 52.246-15 -->
 <div class="addon-suite-card">
-<h3>Field Quality Suite</h3>
-<p class="addon-subtitle">Turn AI findings into field execution.</p>
-<p class="addon-price">From $1,500/month · $16,200/year</p>
-<p class="addon-included"><strong>Included in:</strong> Professional Plus, Portfolio, Enterprise</p>
-<p class="addon-available"><strong>Available as:</strong> Add-on for Professional Core</p>
+<h3>GovCon WAWF / DD-250 &amp; FAR 52.246-15 Pack</h3>
+<p class="addon-subtitle">Headless &amp; Magic-Link DoD CLIN lot inspection, QAR sign-off, and sealed CoC generation (Eco-Suite 4).</p>
+<p class="addon-price">+$249/month &middot; ($149/mo bundled w/ ProposalOS)</p>
+<p class="addon-included"><strong>Included in:</strong> EPC &amp; Industrial Growth, Enterprise</p>
+<p class="addon-available"><strong>Available as:</strong> Add-on for Starter &amp; Professional</p>
 <ul>
-<li>ITP / ICL Management</li>
-<li>Mobile Inspection workflow</li>
-<li>Punch List Management</li>
-<li>NCR / CAR / CAPA</li>
-<li>Closeout tracking</li>
-<li>Lessons Learned Intelligence</li>
-<li>Inspection and evidence tracking</li>
-<li>Field quality dashboards</li>
-<li>AI-generated ITP seeds</li>
-<li>AI lesson candidate suggestions</li>
+<li>CLIN-level Source / Destination inspection routing</li>
+<li>MIL-STD / FAR 52.246-2 automated checklist generation</li>
+<li>Zero-login Inspector / DCMA QAR Magic-Link execution</li>
+<li>DFARS 252.246-7000 DD Form 250 &amp; FAR 52.246-15 Sealed CoC PDF</li>
+<li>1-click SHA-256 webhook push into ProposalOS WAWF Combo</li>
 </ul>
-<a class="btn primary small" href="./contact.html">Add Field Quality</a>
+<a class="btn primary small" href="./contact.html">Add GovCon WAWF Pack</a>
 </div>
 
-<!-- Suite 3 — Surety & Bonding Intelligence -->
+<!-- Add-On 3 — Supply-Chain & ERP PO Lot Gate -->
+<div class="addon-suite-card">
+<h3>Supply-Chain &amp; ERP PO Lot Release Pack</h3>
+<p class="addon-subtitle">Automated PO-line quality gating, 3rd-party QA lab dispatch, and inventory release webhooks (Eco-Suite 5).</p>
+<p class="addon-price">+$199/month &middot; ($99/mo bundled w/ Merch Market Core)</p>
+<p class="addon-included"><strong>Included in:</strong> EPC &amp; Industrial Growth, Enterprise</p>
+<p class="addon-available"><strong>Available as:</strong> Add-on for Starter &amp; Professional</p>
+<ul>
+<li>Dynamic PO line test-case generation from item specs</li>
+<li>AI 3rd-party testing lab &amp; field witness discovery near plant</li>
+<li>Real S3 photo &amp; COA PDF capture with GPS + SHA-256 hash</li>
+<li>Full Pass, Partial Release + MOD-14 NCR Quarantine, or 100% Hold</li>
+<li>Signed webhook release to ERP / Inventory receiving</li>
+</ul>
+<a class="btn primary small" href="./contact.html">Add Supply-Chain Lot Pack</a>
+</div>
+
+<!-- Add-On 4 — Surety & 4C Bond-Readiness -->
 <div class="addon-suite-card surety-premium">
-<h3>Surety &amp; Bonding Intelligence</h3>
-<p class="addon-subtitle">Early warning visibility for contractors, sureties, bonding partners, insurers, lenders, SBA programs, public agencies, and owners.</p>
-<p class="addon-price">From $2,500/month · $27,000/year</p>
-<p class="addon-included"><strong>Included in:</strong> Enterprise / Surety Partner (full)</p>
-<p class="addon-available"><strong>Available as:</strong> Add-on for Professional Plus, Portfolio</p>
+<h3>Surety &amp; 4C Bond-Readiness Suite</h3>
+<p class="addon-subtitle">Live 4C readiness scoring and shareable Bond Producer Evidence Vault for contractors expanding bonding capacity ($5M &rarr; $25M+).</p>
+<p class="addon-price">+$750/month (Sales-Assisted Early Access)</p>
+<p class="addon-included"><strong>Included in:</strong> Enterprise &amp; Surety Partner (Full Multi-Contractor Portal)</p>
+<p class="addon-available"><strong>Available as:</strong> Partner Early Access Add-On for EPC &amp; Industrial Growth</p>
 <div class="surety-addon-layout">
 <div class="surety-addon-features">
 <ul>
-<li>Surety Partner Portal</li>
-<li>Contractor invite workflow</li>
-<li>Contractor project health dashboard</li>
-<li>Bond exposure visibility</li>
-<li>4C readiness score</li>
-<li>Early warning signals</li>
-<li>Open RFI &amp; NCR trend monitoring</li>
-<li>Overdue obligation tracking</li>
-<li>Corrective action tracker</li>
-<li>Surety-ready audit trail</li>
-<li>Evidence vault</li>
-<li>Project risk scorecards</li>
-<li>Partner review dashboard</li>
-<li>Bond-readiness report</li>
+<li>4C Readiness Scorecard (Capital, Capacity, Character, Controls)</li>
+<li>Bond exposure &amp; overdue obligation early-warning signals</li>
+<li>Open RFI, Design Flaw &amp; NCR/CAR aging trackers</li>
+<li>Shareable read-only Bond Producer / Underwriter Evidence Vault</li>
+<li>Claims-defense cryptographic audit trail</li>
 </ul>
-<a class="btn primary small" href="./contact.html">Schedule Surety Partner Call</a>
+<a class="btn primary small" href="./contact.html">Book Surety Partner Call</a>
 </div>
 <div class="surety-metrics-panel">
 <div class="surety-metric"><span class="surety-metric-label">Portfolio Score</span><span class="surety-metric-value">87.4</span></div>
 <div class="surety-metric"><span class="surety-metric-label">Open Risk Items</span><span class="surety-metric-value">14</span></div>
 <div class="surety-metric"><span class="surety-metric-label">Overdue Obligations</span><span class="surety-metric-value">3</span></div>
 <div class="surety-metric"><span class="surety-metric-label">Bond Coverage</span><span class="surety-metric-value">98.2%</span></div>
-<div class="surety-metric"><span class="surety-metric-label">Active RFIs</span><span class="surety-metric-value">28</span></div>
-<div class="surety-metric"><span class="surety-metric-label">Doc Compliance</span><span class="surety-metric-value">94.7%</span></div>
 </div>
 </div>
 </div>
 
-<!-- Suite 4 — Advanced AI + Data -->
-<div class="addon-suite-card">
-<h3>Advanced AI + Data Suite</h3>
-<p class="addon-subtitle">Customize VU-QC for your industry, standards, region, portfolio, and project controls.</p>
-<p class="addon-price">Custom</p>
+<!-- Add-On 5 — Incremental Capacity & Managed Support -->
+<div class="addon-suite-card managed-support">
+<h3>Incremental Scale &amp; Managed QA Support</h3>
+<span class="addon-badge">Flexible Scale</span>
+<p class="addon-subtitle">Add individual projects, internal seats, or embedded VU-QC quality engineering support on demand.</p>
+<p class="addon-price">+$85/mo per Extra Project &middot; +$39/user/mo Extra Internal Seat</p>
 <ul>
-<li>Custom AI rule packs</li>
-<li>Historical project import</li>
-<li>Managed analysis workflows</li>
-<li>API access</li>
-<li>Regional standards packs</li>
-<li>Custom report templates</li>
-<li>Data migration</li>
-<li>SSO / SAML</li>
-<li>Integrations</li>
-<li>Portfolio analytics</li>
-<li>Custom dashboards</li>
-<li>Dedicated implementation support</li>
+<li>External Magic-Link inspectors, OEM suppliers &amp; Owner viewers: <strong>Always $0</strong></li>
+<li>Optional Managed Document Control &amp; Design Review Engineer support</li>
+<li>Turnkey historical ITP, standard, and specification digitization</li>
+<li>Dedicated executive closeout &amp; turnover binder coordination</li>
 </ul>
 <a class="btn primary small" href="./contact.html">Talk to Sales</a>
-</div>
-
-<!-- Suite 5 — Managed Quality Support -->
-<div class="addon-suite-card managed-support">
-<h3>Managed Quality Support</h3>
-<span class="addon-badge">Future / Available by Request</span>
-<p class="addon-subtitle">When your team needs help acting on what VU-QC finds.</p>
-<p class="addon-price">Custom</p>
-<p class="addon-desc">VU-QC is a platform first. For teams that need extra capacity, VU-QC can provide managed support.</p>
-<ul>
-<li>Managed Analysis Support</li>
-<li>QA/QC Document Control Support</li>
-<li>Virtual QA/QC Coordinator</li>
-<li>Embedded QA/QC Manager</li>
-<li>Design Review Engineer Support</li>
-<li>Schedule / Project Controls Support</li>
-<li>Field Quality Support</li>
-<li>Surety Readiness Coordinator</li>
-<li>Closeout Evidence Support</li>
-<li>Training &amp; Onboarding Support</li>
-</ul>
-<p class="addon-note">Managed Quality Support is quoted separately and is not included in standard software subscriptions.</p>
-<a class="btn primary small" href="./contact.html">Discuss Managed Quality Support</a>
 </div>
 
 </div>
 </div>
 </section>
 
-<!-- ====== IMPLEMENTATION, PILOTS, AND SERVICES ====== -->
+<!-- ====== LAUNCH OFFERS, PILOTS & IMPLEMENTATION ====== -->
 <section class="section">
 <div class="container">
-<span class="eyebrow" style="color:var(--blue)">Implementation, Pilots, and Services</span>
-<h2>Enterprise &amp; Sales-Led Deployment Support</h2>
-<p class="impl-subtitle">Sales-led and enterprise deployments may include onboarding, configuration, managed analysis, custom workflows, and implementation support.</p>
-<p class="impl-note">Implementation, onboarding, managed services, staffing, paid pilots, training, travel, and custom professional services are quoted separately and are not automatically discounted by annual billing.</p>
+<span class="eyebrow" style="color:var(--blue)">Fast-Start Pilots &amp; Enterprise Services</span>
+<h2>Prove Value in 48 Hours on a Real Project</h2>
+<p class="impl-subtitle">Eliminate procurement guesswork with our 100%-credited 48-Hour Single-Project Deep Audit or lock in Founding Partner rates.</p>
 <div class="impl-grid">
-<div class="impl-card">
-<h4>Paid Pilot</h4>
-<p class="impl-price">$10,000–$25,000</p>
-<p>For larger contracts, full drawing sets, schedule-risk reviews, surety portfolio reviews, or guided enterprise pilots. Paid pilots may be credited toward an annual agreement when converted.</p>
+<div class="impl-card" style="border-color:rgba(37,99,235,0.45);box-shadow:0 8px 28px rgba(37,99,235,0.08)">
+<h4>48-Hour Single-Project Deep Audit Pilot</h4>
+<p class="impl-price">$2,500 flat (100% Credited to Annual Plan)</p>
+<p>Send us one live prime contract + IFC drawing set. Within 48 hours we deliver an executive Contract Risk, Design Discrepancy &amp; Draft RFI/ITP Briefing — and credit 100% of the $2,500 toward your annual Professional or EPC &amp; Industrial subscription.</p>
+</div>
+<div class="impl-card" style="border-color:rgba(16,185,129,0.45)">
+<h4>Founding Beta Partner Charter (First 10 Teams)</h4>
+<p class="impl-price">30% Off Annual List Rates (24-Month Lock)</p>
+<p>Available to our first 10 annual production partners in exchange for quarterly product feedback and a named customer case study.</p>
 </div>
 <div class="impl-card">
-<h4>Professional Core Onboarding</h4>
-<p class="impl-price">From $5,000</p>
-<p>Project setup, team onboarding, workflow configuration, AI configuration, and initial document analysis support.</p>
+<h4>Custom Industry / MIL-STD AI Rule Pack</h4>
+<p class="impl-price">From $3,500 setup</p>
+<p>Tailored AI verification rules for Utility Substation, Solar, BESS, Data Center, Water/Wastewater, DoD MIL-SPEC, or Owner-specific engineering standards.</p>
 </div>
 <div class="impl-card">
-<h4>Professional Plus Onboarding</h4>
-<p class="impl-price">From $10,000</p>
-<p>Includes field quality workflow setup, schedule-intelligence setup, ITP/ICL planning, NCR/CAPA configuration, and closeout workflow setup.</p>
-</div>
-<div class="impl-card">
-<h4>Portfolio Onboarding</h4>
-<p class="impl-price">From $20,000</p>
-<p>Portfolio dashboards, project templates, user roles, reporting setup, adoption planning, and cross-project workflow configuration.</p>
-</div>
-<div class="impl-card">
-<h4>Enterprise / Surety Implementation</h4>
-<p class="impl-price">From $50,000</p>
-<p>Custom workflows, partner portal configuration, surety dashboard setup, schedule-risk configuration, rule packs, integrations, governance support, and enterprise rollout.</p>
-</div>
-<div class="impl-card">
-<h4>Managed Analysis Service</h4>
-<p class="impl-price">From $3,500–$7,500/project</p>
-<p>VU-QC team helps upload, run, review, organize, and prepare findings for your project team.</p>
-</div>
-<div class="impl-card">
-<h4>Custom Rule Pack</h4>
-<p class="impl-price">From $5,000 setup + annual maintenance</p>
-<p>Custom AI rules for solar, BESS, substation, water/wastewater, transportation, industrial, owner-specific standards, regional compliance, or surety requirements.</p>
-</div>
-<div class="impl-card">
-<h4>Historical Project Import</h4>
-<p class="impl-price">From $2,500/project</p>
-<p>Import and analyze past project records for lessons learned, claims review, quality trend analysis, risk patterns, and future AI rule recommendations.</p>
-</div>
-<div class="impl-card">
-<h4>Surety Portfolio Pilot</h4>
-<p class="impl-price">Custom</p>
-<p>Analyze a contractor or project portfolio for early warning indicators, documentation gaps, corrective action status, and surety readiness.</p>
+<h4>Turnkey Project &amp; Historical Dossier Import</h4>
+<p class="impl-price">From $2,500 / project</p>
+<p>Done-for-you ingestion of legacy ITPs, submittals, drawing registers, and historical NCRs/lessons learned into a ready-to-execute workspace.</p>
 </div>
 </div>
 </div>
@@ -585,46 +472,29 @@
 <!-- ====== AI ANALYSIS CREDITS ====== -->
 <section class="credits-section section">
 <div class="container">
-<span class="eyebrow" style="color:var(--blue)">AI Analysis Credits</span>
-<h2>How Credits Work</h2>
-<p class="credits-subtitle">Credits are consumed when VU-QC runs AI analysis. Usage varies by document type, size, and complexity.</p>
+<span class="eyebrow" style="color:var(--blue)">AI Analysis Credits &amp; Non-Expiring Top-Up Packs</span>
+<h2>Transparent Workload-Based AI Credits</h2>
+<p class="credits-subtitle">Every plan includes a monthly AI credit allowance. Need surge capacity for a major bid or 2,000-sheet IFC issue? Add non-expiring credit packs anytime.</p>
 <div class="credits-table-wrap">
 <table class="credits-table">
-<thead><tr><th>Analysis Type</th><th>Credits</th></tr></thead>
+<thead><tr><th>AI Workflow / Analysis Type</th><th>Credit Weight</th></tr></thead>
 <tbody>
-<tr><td>Contract analysis — single document</td><td>1 credit</td></tr>
-<tr><td>Contract package — primary + exhibits</td><td>3–5 credits</td></tr>
-<tr><td>Drawing review — one discipline</td><td>2 credits</td></tr>
-<tr><td>Full multi-discipline drawing review</td><td>5–10 credits</td></tr>
-<tr><td>Drawing revision comparison</td><td>2 credits</td></tr>
-<tr><td>RFI / obligation / risk re-analysis</td><td>1 credit</td></tr>
-<tr><td>Schedule milestone extraction from contract</td><td>1–2 credits</td></tr>
-<tr><td>Baseline schedule review</td><td>2–3 credits</td></tr>
-<tr><td>Schedule update comparison</td><td>2–3 credits</td></tr>
-<tr><td>Contract-to-schedule milestone alignment</td><td>2–4 credits</td></tr>
-<tr><td>Drawing revision schedule impact review</td><td>1–2 credits</td></tr>
-<tr><td>RFI / NCR delay impact scan</td><td>1–2 credits</td></tr>
-<tr><td>Long-lead equipment schedule risk scan</td><td>1–2 credits</td></tr>
-<tr><td>Full schedule risk review</td><td>3–5 credits</td></tr>
-<tr><td>ITP / ICL seed generation</td><td>1–2 credits</td></tr>
-<tr><td>Punch list / closeout review</td><td>1–2 credits</td></tr>
-<tr><td>NCR / CAPA review</td><td>1–2 credits</td></tr>
-<tr><td>Lessons learned analysis</td><td>1–2 credits</td></tr>
-<tr><td>Surety project health scan</td><td>2–4 credits</td></tr>
-<tr><td>Portfolio trend review</td><td>Custom</td></tr>
-<tr><td>Surety portfolio risk scan</td><td>Custom</td></tr>
+<tr><td>Single Contract, Submittal, or RFI Completeness Scan</td><td>1 credit</td></tr>
+<tr><td>Contract Package (Prime Agreement + Exhibits &amp; Cross-References)</td><td>3–5 credits</td></tr>
+<tr><td>Single-Discipline Drawing Set Scan, OEM FAT Spec Check, or AI ITP Generation</td><td>2 credits</td></tr>
+<tr><td>Drawing Revision-to-Revision Comparison &amp; Drift Check</td><td>2 credits</td></tr>
+<tr><td>Full Multi-Discipline IFC Drawing Package Review</td><td>6–10 credits</td></tr>
+<tr><td>Schedule Milestone / Delay Exposure Alignment or Lessons Learned Synthesis</td><td>1–3 credits</td></tr>
 </tbody>
 </table>
 </div>
-<p class="credits-note">Credit usage varies based on document size, page count, OCR requirements, complexity, analysis depth, and whether the analysis includes contracts, drawings, schedules, RFIs, equipment, inspections, field quality, closeout, and surety risk alignment.</p>
 
-<h3 class="overage-heading">Overage Pricing</h3>
+<h3 class="overage-heading">Self-Serve Non-Expiring AI Credit Top-Up Packs</h3>
 <div class="overage-grid">
-<div class="overage-card"><h4>Starter</h4><p class="overage-price">$35/credit</p></div>
-<div class="overage-card"><h4>Professional Core</h4><p class="overage-price">$25/credit</p></div>
-<div class="overage-card"><h4>Professional Plus</h4><p class="overage-price">$22/credit</p></div>
-<div class="overage-card"><h4>Portfolio</h4><p class="overage-price">$18/credit</p></div>
-<div class="overage-card"><h4>Enterprise</h4><p class="overage-price">Custom bundled volume</p></div>
+<div class="overage-card"><h4>25 AI Credits</h4><p class="overage-price">$375 ($15 / credit)</p></div>
+<div class="overage-card"><h4>100 AI Credits</h4><p class="overage-price">$1,200 ($12 / credit)</p></div>
+<div class="overage-card"><h4>500 AI Credits</h4><p class="overage-price">$4,500 ($9 / credit)</p></div>
+<div class="overage-card"><h4>Enterprise Volume</h4><p class="overage-price">Custom Bundled Pool</p></div>
 </div>
 </div>
 </section>
@@ -633,41 +503,36 @@
 <section class="compare-section section">
 <div class="container">
 <span class="eyebrow" style="color:var(--blue)">Plan Comparison</span>
-<h2>Compare All Plans</h2>
+<h2>Compare All 5 Unified Plans</h2>
 <div class="compare-table">
 <table>
 <thead>
 <tr>
-<th>Module / Feature</th>
+<th>Module / Capability</th>
 <th>Free Pilot</th>
 <th>Starter</th>
-<th>Professional Core</th>
-<th>Professional Plus</th>
-<th>Portfolio</th>
-<th>Enterprise / Surety Partner</th>
+<th class="highlight-col">Professional</th>
+<th>EPC &amp; Industrial</th>
+<th>Enterprise &amp; Surety</th>
 </tr>
 </thead>
 <tbody>
-<tr><td>Core Platform</td><td><span class="val-basic">Sample</span></td><td><span class="val-included">Included</span></td><td><span class="val-included">Included</span></td><td><span class="val-included">Included</span></td><td><span class="val-included">Included</span></td><td><span class="val-included">Included</span></td></tr>
-<tr><td>Contract Intelligence</td><td><span class="val-basic">Sample</span></td><td><span class="val-basic">Basic</span></td><td><span class="val-included">Full</span></td><td><span class="val-included">Full</span></td><td><span class="val-included">Full</span></td><td><span class="val-included">Full</span></td></tr>
-<tr><td>Contract Package Upload</td><td><span class="val-basic">Limited</span></td><td><span class="val-no">No</span></td><td><span class="val-included">Included</span></td><td><span class="val-included">Included</span></td><td><span class="val-included">Included</span></td><td><span class="val-included">Included</span></td></tr>
-<tr><td>Design Review</td><td><span class="val-basic">Sample</span></td><td><span class="val-basic">Single Discipline</span></td><td><span class="val-included">Multi-Discipline</span></td><td><span class="val-included">Multi-Discipline</span></td><td><span class="val-included">Multi-Discipline</span></td><td><span class="val-custom">Full Custom</span></td></tr>
-<tr><td>Drawing Revision Control</td><td><span class="val-basic">Limited</span></td><td><span class="val-basic">Basic</span></td><td><span class="val-included">Included</span></td><td><span class="val-included">Included</span></td><td><span class="val-included">Included</span></td><td><span class="val-included">Included</span></td></tr>
-<tr><td>Schedule Intelligence</td><td><span class="val-basic">Sample if scoped</span></td><td><span class="val-no">No</span></td><td><span class="val-addon">Basic signals / Add-On</span></td><td><span class="val-included">Included</span></td><td><span class="val-included">Included</span></td><td><span class="val-custom">Included / Custom</span></td></tr>
-<tr><td>Field Quality Suite</td><td><span class="val-no">No</span></td><td><span class="val-no">No</span></td><td><span class="val-addon">Add-On</span></td><td><span class="val-included">Included</span></td><td><span class="val-included">Included</span></td><td><span class="val-custom">Included / Custom</span></td></tr>
-<tr><td>ITP / ICL</td><td><span class="val-no">No</span></td><td><span class="val-no">No</span></td><td><span class="val-addon">Add-On</span></td><td><span class="val-included">Included</span></td><td><span class="val-included">Included</span></td><td><span class="val-custom">Included / Custom</span></td></tr>
-<tr><td>Mobile Inspection</td><td><span class="val-no">No</span></td><td><span class="val-no">No</span></td><td><span class="val-addon">Add-On</span></td><td><span class="val-included">Included</span></td><td><span class="val-included">Included</span></td><td><span class="val-custom">Included / Custom</span></td></tr>
-<tr><td>Punch List</td><td><span class="val-no">No</span></td><td><span class="val-no">No</span></td><td><span class="val-addon">Add-On</span></td><td><span class="val-included">Included</span></td><td><span class="val-included">Included</span></td><td><span class="val-custom">Included / Custom</span></td></tr>
-<tr><td>NCR / CAR / CAPA</td><td><span class="val-no">No</span></td><td><span class="val-no">No</span></td><td><span class="val-addon">Add-On</span></td><td><span class="val-included">Included</span></td><td><span class="val-included">Included</span></td><td><span class="val-custom">Included / Custom</span></td></tr>
-<tr><td>Closeout Tracking</td><td><span class="val-no">No</span></td><td><span class="val-no">No</span></td><td><span class="val-addon">Add-On</span></td><td><span class="val-included">Included</span></td><td><span class="val-included">Included</span></td><td><span class="val-custom">Included / Custom</span></td></tr>
-<tr><td>Lessons Learned Intelligence</td><td><span class="val-no">No</span></td><td><span class="val-no">No</span></td><td><span class="val-basic">Limited</span></td><td><span class="val-included">Included</span></td><td><span class="val-included">Included</span></td><td><span class="val-custom">Included / Custom</span></td></tr>
-<tr><td>Surety &amp; Bonding Suite</td><td><span class="val-no">No</span></td><td><span class="val-no">No</span></td><td><span class="val-addon">Optional by approval</span></td><td><span class="val-addon">Add-On</span></td><td><span class="val-addon">Basic included / Full add-on</span></td><td><span class="val-included">Full</span></td></tr>
-<tr><td>AI Agent</td><td><span class="val-basic">Basic</span></td><td><span class="val-basic">Basic</span></td><td><span class="val-included">Included</span></td><td><span class="val-included">Advanced</span></td><td><span class="val-included">Advanced</span></td><td><span class="val-custom">Custom</span></td></tr>
-<tr><td>API Access</td><td><span class="val-no">No</span></td><td><span class="val-no">No</span></td><td><span class="val-addon">Add-On</span></td><td><span class="val-addon">Optional</span></td><td><span class="val-included">Included</span></td><td><span class="val-included">Included</span></td></tr>
-<tr><td>Custom Rule Packs</td><td><span class="val-no">No</span></td><td><span class="val-no">No</span></td><td><span class="val-addon">Add-On</span></td><td><span class="val-addon">Add-On</span></td><td><span class="val-addon">Add-On</span></td><td><span class="val-custom">Included / Custom</span></td></tr>
-<tr><td>SSO / SAML</td><td><span class="val-no">No</span></td><td><span class="val-no">No</span></td><td><span class="val-no">No</span></td><td><span class="val-addon">Optional</span></td><td><span class="val-addon">Optional</span></td><td><span class="val-included">Included</span></td></tr>
-<tr><td>Dedicated Customer Success</td><td><span class="val-no">No</span></td><td><span class="val-no">No</span></td><td><span class="val-no">No</span></td><td><span class="val-addon">Optional</span></td><td><span class="val-included">Quarterly Review</span></td><td><span class="val-included">Included</span></td></tr>
-<tr><td>Managed Quality Support</td><td><span class="val-addon">Optional paid</span></td><td><span class="val-no">Not included</span></td><td><span class="val-addon">Available by request</span></td><td><span class="val-addon">Available by request</span></td><td><span class="val-addon">Available by request</span></td><td><span class="val-custom">Custom available</span></td></tr>
+<tr><td>Active Projects Included</td><td><span class="val-basic">1 Project</span></td><td><span class="val-included">Up to 3</span></td><td class="highlight-col"><span class="val-included">Up to 5</span></td><td><span class="val-included">Up to 15</span></td><td><span class="val-custom">50+ / Unlimited</span></td></tr>
+<tr><td>Internal Workspace Users</td><td><span class="val-basic">2 Users</span></td><td><span class="val-included">5 Users</span></td><td class="highlight-col"><span class="val-included">15 Users</span></td><td><span class="val-included">35 Users</span></td><td><span class="val-custom">Unlimited</span></td></tr>
+<tr><td>External Magic-Link Inspectors, Suppliers &amp; Viewers</td><td><span class="val-no">Preview</span></td><td><span class="val-basic">5 / mo ($0)</span></td><td class="highlight-col"><span class="val-included">Unlimited ($0)</span></td><td><span class="val-included">Unlimited ($0)</span></td><td><span class="val-included">Unlimited ($0)</span></td></tr>
+<tr><td>Included AI Analysis Credits</td><td><span class="val-basic">10 (14d)</span></td><td><span class="val-included">35 / mo</span></td><td class="highlight-col"><span class="val-included">110 / mo</span></td><td><span class="val-included">275 / mo</span></td><td><span class="val-custom">1,000+ Custom</span></td></tr>
+<tr><td>Contract Intelligence (MOD-04)</td><td><span class="val-basic">Sample</span></td><td><span class="val-basic">Single Doc</span></td><td class="highlight-col"><span class="val-included">Full Package</span></td><td><span class="val-included">Full Package</span></td><td><span class="val-custom">Full + Custom Rules</span></td></tr>
+<tr><td>AI Design Review &amp; Flaw Detection (MOD-05)</td><td><span class="val-basic">Sample</span></td><td><span class="val-basic">Single Discipline</span></td><td class="highlight-col"><span class="val-included">Multi-Discipline</span></td><td><span class="val-included">Multi-Discipline</span></td><td><span class="val-custom">Multi + Custom Packs</span></td></tr>
+<tr><td>Document/Drawing Control &amp; Source Viewer (MOD-03)</td><td><span class="val-basic">Preview</span></td><td><span class="val-included">Included</span></td><td class="highlight-col"><span class="val-included">Included</span></td><td><span class="val-included">Included</span></td><td><span class="val-included">Included</span></td></tr>
+<tr><td>Technical RFIs (CAR 6-Section + Excel Grid), Issues &amp; Punch</td><td><span class="val-basic">Preview</span></td><td><span class="val-included">Included</span></td><td class="highlight-col"><span class="val-included">Included</span></td><td><span class="val-included">Included</span></td><td><span class="val-included">Included</span></td></tr>
+<tr><td>ITP &amp; ICL Studio (G1 Blockers, G2 UTC/TZ .ics, Hold Gates)</td><td><span class="val-basic">Read-Only</span></td><td><span class="val-no">No</span></td><td class="highlight-col"><span class="val-included">Full Suite</span></td><td><span class="val-included">Full Suite</span></td><td><span class="val-included">Full Suite</span></td></tr>
+<tr><td>NCR &amp; CAPA Register (MOD-14) + Submittals</td><td><span class="val-no">No</span></td><td><span class="val-basic">Basic NCR</span></td><td class="highlight-col"><span class="val-included">Full NCR &amp; CAPA</span></td><td><span class="val-included">Full NCR &amp; CAPA</span></td><td><span class="val-included">Full NCR &amp; CAPA</span></td></tr>
+<tr><td>SHA-256 Sealed FAR 52.246-15 CoC / WAWF DD-250</td><td><span class="val-no">No</span></td><td><span class="val-addon">Add-On</span></td><td class="highlight-col"><span class="val-included">FAR CoC Included</span></td><td><span class="val-included">Full WAWF + DD-250</span></td><td><span class="val-included">Full + Headless API</span></td></tr>
+<tr><td>OEM FAT Engine (MOD-12 Rev 17) &amp; 4-Gate Lot Release</td><td><span class="val-no">No</span></td><td><span class="val-no">No</span></td><td class="highlight-col"><span class="val-addon">+$599/mo Add-On</span></td><td><span class="val-included">Included</span></td><td><span class="val-included">Included</span></td></tr>
+<tr><td>Closed-Loop 8D CAR (MOD-11) &amp; 19-Section Closeout Dossier</td><td><span class="val-no">No</span></td><td><span class="val-no">No</span></td><td class="highlight-col"><span class="val-no">EPC Growth+</span></td><td><span class="val-included">Included</span></td><td><span class="val-included">Included</span></td></tr>
+<tr><td>Schedule Intelligence, 19-Hop Traceability &amp; Lessons AI</td><td><span class="val-no">No</span></td><td><span class="val-no">No</span></td><td class="highlight-col"><span class="val-no">EPC Growth+</span></td><td><span class="val-included">Included</span></td><td><span class="val-included">Included</span></td></tr>
+<tr><td>Surety Partner Portal &amp; 4C Bonding Intelligence</td><td><span class="val-no">No</span></td><td><span class="val-no">No</span></td><td class="highlight-col"><span class="val-no">No</span></td><td><span class="val-addon">Early Access Add-On</span></td><td><span class="val-included">Full Portal</span></td></tr>
+<tr><td>REST API, Webhooks &amp; Enterprise Cloud SSO (SAML/OIDC)</td><td><span class="val-no">No</span></td><td><span class="val-no">No</span></td><td class="highlight-col"><span class="val-no">No</span></td><td><span class="val-included">API &amp; Webhooks</span></td><td><span class="val-included">API + Cloud SSO</span></td></tr>
 </tbody>
 </table>
 </div>
@@ -685,19 +550,19 @@
 <p class="roi-impact-value">$50K–$500K+</p>
 </div>
 <div class="roi-impact-card">
-<h4>One drawing coordination issue</h4>
+<h4>One IFC drawing coordination clash</h4>
 <p class="roi-impact-value">$25K–$250K+</p>
 </div>
 <div class="roi-impact-card">
-<h4>One schedule delay or long-lead equipment issue</h4>
-<p class="roi-impact-value">Delay exposure, acceleration cost, liquidated damages, or claim risk</p>
+<h4>One defective OEM equipment shipment</h4>
+<p class="roi-impact-value">$50K+/day in schedule delay &amp; liquidated damages</p>
 </div>
 <div class="roi-impact-card">
-<h4>One uncontrolled quality issue</h4>
-<p class="roi-impact-value">Rework, NCR/CAPA escalation, punch list delay, closeout delay, or surety concern</p>
+<h4>One incomplete turnover dossier</h4>
+<p class="roi-impact-value">Delayed Substantial Completion &amp; retention release</p>
 </div>
 </div>
-<p class="roi-conservative">If VU-QC helps catch just one issue that would have cost $25,000, it can pay for months of platform use.</p>
+<p class="roi-conservative">Catching a single $25,000 design conflict or preventing one unverified factory shipment pays for an entire annual VU-QC subscription immediately.</p>
 
 <h3 class="roi-calc-heading">ROI Calculator</h3>
 <div class="roi-calculator">
@@ -709,8 +574,8 @@
 </div>
 <div class="roi-input-group">
 <label for="roiProjects">Number of active projects</label>
-<input type="range" id="roiProjects" min="1" max="100" step="1" value="10" />
-<output id="roiProjectsOut">10</output>
+<input type="range" id="roiProjects" min="1" max="60" step="1" value="5" />
+<output id="roiProjectsOut">5</output>
 </div>
 <div class="roi-input-group">
 <label for="roiRework">Estimated rework percentage (%)</label>
@@ -745,14 +610,14 @@
 </div>
 <div class="roi-results">
 <div class="roi-result"><span class="roi-result-label">Potential Risk Exposure</span><span class="roi-result-value" id="roiExposure">$2,000,000</span></div>
-<div class="roi-result"><span class="roi-result-label">Estimated Preventable Cost</span><span class="roi-result-value" id="roiPreventable">$1,000,000</span></div>
+<div class="roi-result"><span class="roi-result-label">Estimated Preventable Cost</span><span class="roi-result-value" id="roiPreventable">$500,000</span></div>
 <div class="roi-result"><span class="roi-result-label">Estimated Review Time Savings</span><span class="roi-result-value" id="roiTimeSavings">$75,000</span></div>
-<div class="roi-result"><span class="roi-result-label">VU-QC Annual Cost</span><span class="roi-result-value" id="roiAnnualCost">$32,390</span></div>
-<div class="roi-result"><span class="roi-result-label">Estimated Payback Period</span><span class="roi-result-value" id="roiPayback">~1 month</span></div>
-<div class="roi-result"><span class="roi-result-label">Suggested Plan</span><span class="roi-result-value" id="roiPlan">Professional Core</span></div>
+<div class="roi-result"><span class="roi-result-label">VU-QC Annual Subscription</span><span class="roi-result-value" id="roiAnnualCost">$10,188</span></div>
+<div class="roi-result"><span class="roi-result-label">Estimated Payback Period</span><span class="roi-result-value" id="roiPayback">&lt; 1 month</span></div>
+<div class="roi-result"><span class="roi-result-label">Suggested Plan</span><span class="roi-result-value" id="roiPlan">Professional</span></div>
 </div>
 </div>
-<p class="roi-disclaimer">ROI estimates are illustrative and depend on project size, document quality, team adoption, project controls, and risk profile.</p>
+<p class="roi-disclaimer">ROI estimates are illustrative and depend on project complexity, document quality, and workflow adoption.</p>
 </div>
 </section>
 
@@ -764,88 +629,33 @@
 <div class="faq-grid">
 
 <div class="faq-item">
-<button class="faq-question" type="button">What discount do annual customers receive?</button>
-<div class="faq-answer"><p>Annual customers receive a 10% discount compared to paying monthly for 12 months.</p></div>
+<button class="faq-question" type="button">Do external suppliers, witnesses, and Owner reps require paid seats?</button>
+<div class="faq-answer"><p>No. External Magic-Link inspectors, OEM supplier FAT uploaders, 3rd-party QA witnesses, DCMA QARs, and read-only Owner viewers are $0 and unlimited on Professional, EPC &amp; Industrial Growth, and Enterprise plans.</p></div>
 </div>
 
 <div class="faq-item">
-<button class="faq-question" type="button">Why is the annual discount only 10%?</button>
-<div class="faq-answer"><p>VU-QC includes AI analysis, onboarding, support, infrastructure, product updates, enterprise readiness, and high-touch construction workflows. A 10% annual discount rewards commitment while keeping the platform sustainable.</p></div>
+<button class="faq-question" type="button">How much do annual customers save?</button>
+<div class="faq-answer"><p>Annual billing saves approximately 17% compared to monthly billing ($330/mo vs $399/mo on Starter, $849/mo vs $999/mo on Professional, and $2,099/mo vs $2,499/mo on EPC &amp; Industrial Growth).</p></div>
 </div>
 
 <div class="faq-item">
-<button class="faq-question" type="button">What counts as an active project?</button>
-<div class="faq-answer"><p>An active project is a project with documents uploaded, analysis activity, active registers, or active workflows within the current billing period.</p></div>
+<button class="faq-question" type="button">How does the 14-Day Free Project Pilot work?</button>
+<div class="faq-answer"><p>Click &ldquo;Start Free Pilot&rdquo; to launch a real workspace immediately with 1 active project, 2 internal users, and 10 AI credits — no credit card required.</p></div>
 </div>
 
 <div class="faq-item">
-<button class="faq-question" type="button">What are AI analysis credits?</button>
-<div class="faq-answer"><p>Credits are used when VU-QC runs AI analysis on contracts, drawings, packages, revisions, schedules, RFIs, obligations, risks, field quality records, closeout records, or surety scans.</p></div>
+<button class="faq-question" type="button">How does the $2,500 48-Hour Single-Project Deep Audit work?</button>
+<div class="faq-answer"><p>For executives evaluating VU-QC on an active bid or mobilization, our engineering team ingests your prime contract and IFC drawing set, delivers an executive Risk, Design Discrepancy &amp; Draft RFI/ITP report within 48 hours, and credits 100% of the $2,500 toward an annual Professional or EPC &amp; Industrial subscription.</p></div>
 </div>
 
 <div class="faq-item">
-<button class="faq-question" type="button">Why does VU-QC use AI credits?</button>
-<div class="faq-answer"><p>AI document analysis has real compute costs and varies by document size, page count, OCR needs, and analysis depth. Credits let pricing scale with workload rather than only with user seats.</p></div>
+<button class="faq-question" type="button">What happens if we use all of our monthly AI credits?</button>
+<div class="faq-answer"><p>Your team retains full access to all registers, ITP/ICL field execution, RFIs, FAT workflows, and exports. You can add non-expiring AI Credit Top-Up Packs (25 for $375, 100 for $1,200, or 500 for $4,500) anytime.</p></div>
 </div>
 
 <div class="faq-item">
-<button class="faq-question" type="button">Do you offer a free trial?</button>
-<div class="faq-answer"><p>Yes. VU-QC offers a Free Project Pilot using one real project so teams can see actual results before committing.</p></div>
-</div>
-
-<div class="faq-item">
-<button class="faq-question" type="button">Can we start with a paid pilot?</button>
-<div class="faq-answer"><p>Yes. Larger teams, sureties, and enterprise buyers can start with a paid pilot that can be credited toward an annual agreement if converted.</p></div>
-</div>
-
-<div class="faq-item">
-<button class="faq-question" type="button">Are implementation fees discounted annually?</button>
-<div class="faq-answer"><p>No. Implementation, onboarding, managed analysis, training, staffing, and custom services are quoted separately and are not automatically discounted by annual billing.</p></div>
-</div>
-
-<div class="faq-item">
-<button class="faq-question" type="button">Can we upgrade plans?</button>
-<div class="faq-answer"><p>Yes. You can upgrade as project volume, users, AI analysis needs, schedule workflows, field quality workflows, and surety readiness needs increase.</p></div>
-</div>
-
-<div class="faq-item">
-<button class="faq-question" type="button">Is VU-QC replacing engineers?</button>
-<div class="faq-answer"><p>No. VU-QC helps engineers, QA/QC managers, project managers, field teams, and surety partners find issues earlier. Humans approve final actions.</p></div>
-</div>
-
-<div class="faq-item">
-<button class="faq-question" type="button">Does VU-QC support global teams?</button>
-<div class="faq-answer"><p>Yes. The platform is being designed for multilingual, multi-currency, metric/imperial, and region-specific construction workflows.</p></div>
-</div>
-
-<div class="faq-item">
-<button class="faq-question" type="button">Does VU-QC include Schedule Intelligence?</button>
-<div class="faq-answer"><p>Schedule Intelligence is included in Professional Plus, Portfolio, and Enterprise / Surety Partner plans. Professional Core includes basic schedule signals and can add the full Schedule Intelligence Suite.</p></div>
-</div>
-
-<div class="faq-item">
-<button class="faq-question" type="button">Does VU-QC include Field Quality?</button>
-<div class="faq-answer"><p>Field Quality is available as an add-on for Professional Core and included in Professional Plus, Portfolio, and Enterprise.</p></div>
-</div>
-
-<div class="faq-item">
-<button class="faq-question" type="button">Does VU-QC include Surety Intelligence?</button>
-<div class="faq-answer"><p>Surety Intelligence is available as an add-on, included as a basic dashboard in Portfolio, and fully included in Enterprise / Surety Partner plans.</p></div>
-</div>
-
-<div class="faq-item">
-<button class="faq-question" type="button">Can surety companies invite contractors?</button>
-<div class="faq-answer"><p>Yes. The Enterprise / Surety Partner plan supports contractor invite workflows, bond-readiness review, corrective action tracking, evidence review, and project risk visibility.</p></div>
-</div>
-
-<div class="faq-item">
-<button class="faq-question" type="button">Does VU-QC offer staffing or managed support?</button>
-<div class="faq-answer"><p>VU-QC is a platform first, but Managed Quality Support is available by request for teams that need help with document control, managed analysis, QA/QC coordination, design review support, schedule risk support, field quality workflows, closeout, or surety readiness.</p></div>
-</div>
-
-<div class="faq-item">
-<button class="faq-question" type="button">Are prices final?</button>
-<div class="faq-answer"><p>Displayed prices are standard starting points. Final pricing may vary by region, project volume, AI analysis volume, implementation scope, support level, and enterprise requirements.</p></div>
+<button class="faq-question" type="button">Can we add OEM FAT or GovCon WAWF / DD-250 to a lower tier?</button>
+<div class="faq-answer"><p>Yes. Professional teams with 5 or fewer projects can add the OEM FAT &amp; 4-Gate Shipment Release module for +$599/mo, and Starter or Professional teams can add the GovCon WAWF / FAR 52.246-15 Pack (+$249/mo, or +$149/mo with ProposalOS) or Supply-Chain PO Lot Pack (+$199/mo, or +$99/mo with Merch Market Core).</p></div>
 </div>
 
 </div>
@@ -855,10 +665,10 @@
 <!-- ====== FINAL CTA ====== -->
 <section class="final-cta section">
 <div class="container center">
-<h2>Ready to See What VU-QC Finds in Your Projects?</h2>
-<p>Start with one real project. No credit card required.</p>
+<h2>Ready to Catch Risks Before You Build Them?</h2>
+<p>Launch a 14-day Free Project Pilot in 60 seconds — no credit card required.</p>
 <div class="hero-actions" style="justify-content:center">
-<a class="btn primary lg" href="./contact.html">Start Free Pilot</a>
+<a class="btn primary lg" href="https://app.vu-qc.com/register?plan=trial">Start 14-Day Free Pilot</a>
 <a class="btn ghost lg" style="border:1px solid var(--line);color:var(--navy)" href="./contact.html">Book Pricing Call</a>
 </div>
 </div>
@@ -870,7 +680,7 @@
 <footer class="footer" id="contact">
 <div class="container footer-grid">
 <div><img class="footer-logo" src="./assets/vuqc-logo-light.png" alt="VU-QC logo" /><p>AI-powered construction intelligence for global infrastructure, energy, utility, and commercial construction teams.</p><form class="newsletter"><input type="email" placeholder="Newsletter email" aria-label="Newsletter email" /><button type="button" class="btn primary">Subscribe</button></form></div>
-<div><h4>Product</h4><a href="./platform.html">Platform</a><a href="./modules.html">Modules</a><a href="./pricing.html">Pricing</a></div>
+<div><h4>Product</h4><a href="./platform.html">Platform</a><a href="./modules.html">Modules</a><a href="./pricing.html">Pricing</a><a href="https://app.vu-qc.com/login">App Login</a><a href="https://app.vu-qc.com/register?plan=trial">Start Free Pilot</a></div>
 <div><h4>Modules</h4><a href="./modules.html#contractModule">Contract Intelligence</a><a href="./modules.html#designModule">Design Review</a><a href="./modules.html#rfiModule">RFI Management</a></div>
 <div><h4>Surety &amp; Bonding</h4><a href="./surety.html">Dashboard</a><a href="./surety.html">Partner visibility</a><a href="./contact.html">Contact</a></div>
 <div><h4>Company</h4><a href="./contact.html">Contact</a><a href="./global-support.html">Global Support</a><a href="mailto:info@vu-qc.com">info@vu-qc.com</a></div>
@@ -906,22 +716,567 @@
 
 <script>
 const canned = {
-  'Which plan fits my team?': 'Most teams start with a Free Pilot on one real project, then move to Professional Core for full multi-module coverage. Professional Plus adds Schedule Intelligence and Field Quality. Portfolio is for multi-project visibility. Enterprise is best for sureties, large EPCs, and portfolio-level risk intelligence.',
-  'How does the free pilot work?': 'Upload one real contract or drawing package. VU-QC runs a sample analysis and shows you extracted obligations, risks, RFI candidates, and design issues from your actual project data. No credit card needed.',
-  'What are AI analysis credits?': 'Credits are consumed when VU-QC runs AI analysis — one credit for a single contract, 2–5 for drawing reviews, 3–5 for full contract packages, 1–2 for schedule extractions, and 2–4 for surety health scans. Credits scale with document complexity.',
-  'Does VU-QC include surety features?': 'Surety & Bonding Intelligence starts at $2,500/mo as an add-on for Professional Plus and Portfolio. It is fully included in Enterprise / Surety Partner plans. It provides contractor health dashboards, bond exposure visibility, 4C readiness scoring, and early warning signals.',
-  'How much could we save?': 'Use the ROI calculator above to estimate. Most teams find that catching one $25K+ issue pays for months of platform use.'
+  'Which plan fits my team?': 'Subcontractors and small OEM shops start on Starter ($330/mo annual). Mid-size GCs and Federal Primes choose Professional ($849/mo annual) for Multi-Discipline AI Design Review, full ITP/ICL Studio, and unlimited Magic-Link guests. Regional EPCs and industrial builders choose EPC & Industrial Growth ($2,099/mo annual) for OEM FAT Rev 17 shipment release, 8D CAR, Schedule Intelligence, and 19-Section Closeout Dossiers.',
+  'How does the free pilot work?': 'Start immediately at app.vu-qc.com with 1 active project, 2 internal users, and 10 AI credits for 14 days — no credit card required.',
+  'What are AI analysis credits?': '1 credit scans a single contract or RFI, 2 credits run a single-discipline drawing review, FAT spec check, or AI ITP seed, and 6–10 credits analyze a full multi-discipline IFC package. Non-expiring top-up packs start at $375 for 25 credits.',
+  'Does VU-QC include surety features?': 'Surety 4C Bond-Readiness is available as an Early Access add-on (+$750/mo) on EPC & Industrial Growth, and the full multi-contractor Surety Partner Portal is included in Enterprise & Surety Partner plans (from $5,950/mo).',
+  'How much could we save?': 'Catching a single $25K+ IFC drawing conflict or preventing one delayed switchgear shipment typically pays for an entire annual VU-QC subscription in the first month.'
 };
 
 /* ====== CURRENCY CONVERSION ====== */
 const currencyMap = {
-  USD: { symbol: '$', rate: 1 },
-  CAD: { symbol: 'C$', rate: 1.35 },
+  USD: { symbol: '
+
+/* ====== BILLING TOGGLE ====== */
+document.querySelectorAll('[data-billing]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('[data-billing]').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    currentBilling = btn.dataset.billing;
+    updatePricing();
+  });
+});
+
+/* ====== CURRENCY SELECT (inline) ====== */
+const currencySelect = document.getElementById('currencySelect');
+if (currencySelect) {
+  currencySelect.addEventListener('change', () => {
+    currentCurrency = currencySelect.value;
+    updatePricing();
+  });
+}
+
+/* ====== ROI CALCULATOR ====== */
+function updateROI() {
+  const volume = parseFloat(document.getElementById('roiVolume')?.value || 50000000);
+  const projects = parseFloat(document.getElementById('roiProjects')?.value || 10);
+  const rework = parseFloat(document.getElementById('roiRework')?.value || 4);
+  const issueCost = parseFloat(document.getElementById('roiIssueCost')?.value || 50000);
+  const issuesPrevented = parseFloat(document.getElementById('roiIssuesPrevented')?.value || 2);
+  const hours = parseFloat(document.getElementById('roiHours')?.value || 2000);
+  const laborRate = parseFloat(document.getElementById('roiLaborRate')?.value || 125);
+  const delayCost = parseFloat(document.getElementById('roiDelayCost')?.value || 15000);
+
+  const c = currencyMap[currentCurrency] || currencyMap.USD;
+
+  const exposure = volume * (rework / 100);
+  const preventable = issuesPrevented * projects * issueCost;
+  const timeSavings = hours * 0.3 * laborRate;
+
+  // Determine suggested plan and annual cost (Unified 5-Tier Blueprint)
+  let suggestedPlan = 'Professional';
+  let annualCost = 10188;
+  if (projects <= 3) { suggestedPlan = 'Starter'; annualCost = 3960; }
+  else if (projects <= 5) { suggestedPlan = 'Professional'; annualCost = 10188; }
+  else if (projects <= 15) { suggestedPlan = 'EPC & Industrial Growth'; annualCost = 25188; }
+  else { suggestedPlan = 'Enterprise & Surety Partner'; annualCost = 65000; }
+
+  const paybackMonths = preventable > 0 ? annualCost / (preventable / 12) : 0;
+
+  // Update output labels
+  const volOut = document.getElementById('roiVolumeOut');
+  if (volOut) volOut.textContent = volume >= 1000000 ? '$' + (volume / 1000000) + 'M' : '$' + volume.toLocaleString();
+  const projOut = document.getElementById('roiProjectsOut');
+  if (projOut) projOut.textContent = projects;
+  const reworkOut = document.getElementById('roiReworkOut');
+  if (reworkOut) reworkOut.textContent = rework + '%';
+  const issueOut = document.getElementById('roiIssueCostOut');
+  if (issueOut) issueOut.textContent = issueCost >= 1000 ? '$' + (issueCost / 1000) + 'K' : '$' + issueCost.toLocaleString();
+  const ipOut = document.getElementById('roiIssuesPreventedOut');
+  if (ipOut) ipOut.textContent = issuesPrevented;
+  const hoursOut = document.getElementById('roiHoursOut');
+  if (hoursOut) hoursOut.textContent = hours.toLocaleString();
+  const laborOut = document.getElementById('roiLaborRateOut');
+  if (laborOut) laborOut.textContent = '$' + laborRate;
+  const delayOut = document.getElementById('roiDelayCostOut');
+  if (delayOut) delayOut.textContent = '$' + delayCost.toLocaleString();
+
+  // Update results
+  const elExposure = document.getElementById('roiExposure');
+  if (elExposure) elExposure.textContent = formatMoney(exposure, currentCurrency);
+  const elPreventable = document.getElementById('roiPreventable');
+  if (elPreventable) elPreventable.textContent = formatMoney(preventable, currentCurrency);
+  const elTimeSavings = document.getElementById('roiTimeSavings');
+  if (elTimeSavings) elTimeSavings.textContent = formatMoney(timeSavings, currentCurrency);
+  const elAnnualCost = document.getElementById('roiAnnualCost');
+  if (elAnnualCost) elAnnualCost.textContent = formatMoney(annualCost, currentCurrency);
+  const elPayback = document.getElementById('roiPayback');
+  if (elPayback) elPayback.textContent = paybackMonths < 1 ? '< 1 month' : '~' + Math.ceil(paybackMonths) + ' month' + (Math.ceil(paybackMonths) > 1 ? 's' : '');
+  const elPlan = document.getElementById('roiPlan');
+  if (elPlan) elPlan.textContent = suggestedPlan;
+}
+
+/* ROI input listeners */
+['roiVolume','roiProjects','roiRework','roiIssueCost','roiIssuesPrevented','roiHours','roiLaborRate','roiDelayCost'].forEach(id => {
+  const el = document.getElementById(id);
+  if (el) el.addEventListener('input', updateROI);
+});
+
+/* ====== SHARED SITE JS ====== */
+const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+const mobileNav = document.getElementById('mobileNav');
+const mobileMenuBtn = document.querySelector('[data-toggle-mobile]');
+
+document.querySelectorAll('.main-nav a, .mobile-nav a').forEach(link => {
+  const href = (link.getAttribute('href') || '').replace('./', '');
+  const target = href.split('#')[0] || 'index.html';
+  if (target === currentPage) {
+    link.classList.add('active');
+    link.setAttribute('aria-current', 'page');
+  } else {
+    link.removeAttribute('aria-current');
+  }
+});
+
+document.querySelectorAll('.mobile-nav a').forEach(link => link.addEventListener('click', () => {
+  mobileNav?.classList.remove('open');
+  mobileMenuBtn?.setAttribute('aria-expanded', 'false');
+}));
+
+document.querySelector('[data-toggle-mobile]')?.addEventListener('click', toggleMegaMenu);
+
+/* Mega Menu Toggle */
+const megaMenu = document.getElementById('megaMenu');
+const megaOverlay = document.getElementById('megaOverlay');
+const megaCloseBtn = document.getElementById('megaCloseBtn');
+
+function openMegaMenu() {
+  megaMenu?.classList.add('open');
+  megaOverlay?.classList.add('open');
+  megaMenu?.setAttribute('aria-hidden', 'false');
+  mobileMenuBtn?.setAttribute('aria-expanded', 'true');
+  mobileMenuBtn.textContent = 'Close';
+}
+function closeMegaMenu() {
+  megaMenu?.classList.remove('open');
+  megaOverlay?.classList.remove('open');
+  megaMenu?.setAttribute('aria-hidden', 'true');
+  mobileMenuBtn?.setAttribute('aria-expanded', 'false');
+  mobileMenuBtn.textContent = 'Menu';
+}
+function toggleMegaMenu() {
+  if (megaMenu?.classList.contains('open')) { closeMegaMenu(); } else { openMegaMenu(); }
+}
+
+megaCloseBtn?.addEventListener('click', closeMegaMenu);
+megaOverlay?.addEventListener('click', closeMegaMenu);
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMegaMenu(); });
+
+/* Highlight active page in mega menu */
+document.querySelectorAll('.mega-link').forEach(link => {
+  const href = (link.getAttribute('href') || '').replace('./', '');
+  const target = href.split('#')[0] || 'index.html';
+  if (target === currentPage) {
+    link.classList.add('active');
+    link.setAttribute('aria-current', 'page');
+  }
+});
+
+/* Dropdown menu toggle */
+const toggleMenu = (id) => document.getElementById(id)?.classList.toggle('open');
+document.querySelectorAll('[data-toggle]').forEach(btn => btn.addEventListener('click', e => {
+  e.stopPropagation();
+  toggleMenu(btn.dataset.toggle);
+}));
+document.addEventListener('click', () => document.querySelectorAll('.select-menu').forEach(m => m.classList.remove('open')));
+
+/* Global Selector Handlers */
+document.querySelectorAll('[data-lang]').forEach(b => b.onclick = () => {
+  const v = b.dataset.lang;
+  const el = document.getElementById('langValue');
+  if (el) el.textContent = v;
+  const mobileLang = document.getElementById('mobileLangValue');
+  if (mobileLang) mobileLang.textContent = v;
+});
+
+document.querySelectorAll('[data-currency]').forEach(b => b.onclick = () => {
+  const v = b.dataset.currency;
+  const el = document.getElementById('currencyValue');
+  if (el) el.textContent = v;
+  const mobileCurrency = document.getElementById('mobileCurrencyValue');
+  if (mobileCurrency) mobileCurrency.textContent = v;
+  const currencyHero = document.getElementById('currencyHero');
+  if (currencyHero) currencyHero.textContent = `${v} 148M`;
+  const currencyBadge = document.getElementById('currencyBadge');
+  if (currencyBadge) currencyBadge.textContent = v;
+  const exposureValue = document.getElementById('exposureValue');
+  if (exposureValue) exposureValue.textContent = `${v} 148M`;
+  
+  if (typeof updatePricing === 'function') {
+    currentCurrency = v;
+    updatePricing();
+  }
+});
+
+document.querySelectorAll('[data-measure]').forEach(b => b.onclick = () => {
+  const v = b.dataset.measure;
+  const el = document.getElementById('measureValue');
+  if (el) el.textContent = v;
+  
+  if (typeof updatePricing === 'function') {
+    updatePricing();
+  }
+});
+
+document.querySelectorAll('[data-region]').forEach(b => b.onclick = () => {
+  const v = b.dataset.region;
+  const el = document.getElementById('regionValue');
+  if (el) el.textContent = v;
+  const regionLabel = document.getElementById('regionLabel');
+  if (regionLabel) regionLabel.textContent = v;
+  const heroRegionLabel = document.getElementById('heroRegionLabel');
+  if (heroRegionLabel) heroRegionLabel.textContent = v;
+  const footerRegion = document.getElementById('footerRegionValue');
+  if (footerRegion) footerRegion.textContent = v;
+  const mobileRegion = document.getElementById('mobileRegionValue');
+  if (mobileRegion) mobileRegion.textContent = v;
+  
+  if (typeof updatePricing === 'function') {
+    updatePricing();
+  }
+});
+
+document.querySelectorAll('[data-footer-region]').forEach(b => b.onclick = () => {
+  const v = b.dataset.footerRegion;
+  const footerRegion = document.getElementById('footerRegionValue');
+  if (footerRegion) footerRegion.textContent = v;
+  const regionValue = document.getElementById('regionValue');
+  if (regionValue) regionValue.textContent = v;
+  const mobileRegion = document.getElementById('mobileRegionValue');
+  if (mobileRegion) mobileRegion.textContent = v;
+  
+  if (typeof updatePricing === 'function') {
+    updatePricing();
+  }
+});
+
+/* Modals */
+const openModal = (id) => { closeMegaMenu(); document.getElementById(id)?.classList.add('open'); };
+const closeModals = () => document.querySelectorAll('.modal').forEach(m => m.classList.remove('open'));
+document.querySelectorAll('[data-open-demo]').forEach(b => b.onclick = () => openModal(b.dataset.openDemo));
+document.querySelector('[data-open-preview]')?.addEventListener('click', () => openModal('previewModal'));
+document.querySelectorAll('[data-close-modal]').forEach(b => b.onclick = closeModals);
+document.querySelectorAll('.modal').forEach(m => m.addEventListener('click', e => {
+  if (e.target === m) closeModals();
+}));
+
+/* Assistant Drawer */
+const drawer = document.getElementById('assistantDrawer');
+const log = document.getElementById('assistantLog');
+const assistantTrigger = document.getElementById('assistantTrigger');
+if (assistantTrigger) {
+  assistantTrigger.onclick = () => drawer?.classList.toggle('open');
+}
+const assistantClose = document.getElementById('assistantClose');
+if (assistantClose) {
+  assistantClose.onclick = () => drawer?.classList.remove('open');
+}
+document.querySelectorAll('.assistant-prompt').forEach(btn => btn.onclick = () => {
+  const q = btn.textContent.trim();
+  if (typeof canned !== 'undefined' && canned[q]) {
+    log?.insertAdjacentHTML('beforeend', `<div class="chat-msg user">${q}</div><div class="chat-msg ai">${canned[q]}</div>`);
+  } else {
+    log?.insertAdjacentHTML('beforeend', `<div class="chat-msg user">${q}</div><div class="chat-msg ai">Please contact us for more details.</div>`);
+  }
+  if (log) log.scrollTop = log.scrollHeight;
+});
+
+
+
+/* ====== FAQ ACCORDION ====== */
+document.querySelectorAll('.faq-question').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const item = btn.closest('.faq-item');
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  });
+});
+
+/* Init pricing on load */
+updatePricing();
+</script>
+</body>
+</html>, rate: 1 },
+  CAD: { symbol: 'C
+
+/* ====== BILLING TOGGLE ====== */
+document.querySelectorAll('[data-billing]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('[data-billing]').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    currentBilling = btn.dataset.billing;
+    updatePricing();
+  });
+});
+
+/* ====== CURRENCY SELECT (inline) ====== */
+const currencySelect = document.getElementById('currencySelect');
+if (currencySelect) {
+  currencySelect.addEventListener('change', () => {
+    currentCurrency = currencySelect.value;
+    updatePricing();
+  });
+}
+
+/* ====== ROI CALCULATOR ====== */
+function updateROI() {
+  const volume = parseFloat(document.getElementById('roiVolume')?.value || 50000000);
+  const projects = parseFloat(document.getElementById('roiProjects')?.value || 10);
+  const rework = parseFloat(document.getElementById('roiRework')?.value || 4);
+  const issueCost = parseFloat(document.getElementById('roiIssueCost')?.value || 50000);
+  const issuesPrevented = parseFloat(document.getElementById('roiIssuesPrevented')?.value || 2);
+  const hours = parseFloat(document.getElementById('roiHours')?.value || 2000);
+  const laborRate = parseFloat(document.getElementById('roiLaborRate')?.value || 125);
+  const delayCost = parseFloat(document.getElementById('roiDelayCost')?.value || 15000);
+
+  const c = currencyMap[currentCurrency] || currencyMap.USD;
+
+  const exposure = volume * (rework / 100);
+  const preventable = issuesPrevented * projects * issueCost;
+  const timeSavings = hours * 0.3 * laborRate;
+
+  // Determine suggested plan and annual cost
+  let suggestedPlan = 'Professional Core';
+  let annualCost = 32390;
+  if (projects <= 3) { suggestedPlan = 'Starter'; annualCost = 8630; }
+  else if (projects <= 15) { suggestedPlan = 'Professional Core'; annualCost = 32390; }
+  else if (projects <= 25) { suggestedPlan = 'Professional Plus'; annualCost = 64790; }
+  else if (projects <= 50) { suggestedPlan = 'Portfolio'; annualCost = 91790; }
+  else { suggestedPlan = 'Enterprise'; annualCost = 180000; }
+
+  const paybackMonths = preventable > 0 ? annualCost / (preventable / 12) : 0;
+
+  // Update output labels
+  const volOut = document.getElementById('roiVolumeOut');
+  if (volOut) volOut.textContent = volume >= 1000000 ? '$' + (volume / 1000000) + 'M' : '$' + volume.toLocaleString();
+  const projOut = document.getElementById('roiProjectsOut');
+  if (projOut) projOut.textContent = projects;
+  const reworkOut = document.getElementById('roiReworkOut');
+  if (reworkOut) reworkOut.textContent = rework + '%';
+  const issueOut = document.getElementById('roiIssueCostOut');
+  if (issueOut) issueOut.textContent = issueCost >= 1000 ? '$' + (issueCost / 1000) + 'K' : '$' + issueCost.toLocaleString();
+  const ipOut = document.getElementById('roiIssuesPreventedOut');
+  if (ipOut) ipOut.textContent = issuesPrevented;
+  const hoursOut = document.getElementById('roiHoursOut');
+  if (hoursOut) hoursOut.textContent = hours.toLocaleString();
+  const laborOut = document.getElementById('roiLaborRateOut');
+  if (laborOut) laborOut.textContent = '$' + laborRate;
+  const delayOut = document.getElementById('roiDelayCostOut');
+  if (delayOut) delayOut.textContent = '$' + delayCost.toLocaleString();
+
+  // Update results
+  const elExposure = document.getElementById('roiExposure');
+  if (elExposure) elExposure.textContent = formatMoney(exposure, currentCurrency);
+  const elPreventable = document.getElementById('roiPreventable');
+  if (elPreventable) elPreventable.textContent = formatMoney(preventable, currentCurrency);
+  const elTimeSavings = document.getElementById('roiTimeSavings');
+  if (elTimeSavings) elTimeSavings.textContent = formatMoney(timeSavings, currentCurrency);
+  const elAnnualCost = document.getElementById('roiAnnualCost');
+  if (elAnnualCost) elAnnualCost.textContent = formatMoney(annualCost, currentCurrency);
+  const elPayback = document.getElementById('roiPayback');
+  if (elPayback) elPayback.textContent = paybackMonths < 1 ? '< 1 month' : '~' + Math.ceil(paybackMonths) + ' month' + (Math.ceil(paybackMonths) > 1 ? 's' : '');
+  const elPlan = document.getElementById('roiPlan');
+  if (elPlan) elPlan.textContent = suggestedPlan;
+}
+
+/* ROI input listeners */
+['roiVolume','roiProjects','roiRework','roiIssueCost','roiIssuesPrevented','roiHours','roiLaborRate','roiDelayCost'].forEach(id => {
+  const el = document.getElementById(id);
+  if (el) el.addEventListener('input', updateROI);
+});
+
+/* ====== SHARED SITE JS ====== */
+const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+const mobileNav = document.getElementById('mobileNav');
+const mobileMenuBtn = document.querySelector('[data-toggle-mobile]');
+
+document.querySelectorAll('.main-nav a, .mobile-nav a').forEach(link => {
+  const href = (link.getAttribute('href') || '').replace('./', '');
+  const target = href.split('#')[0] || 'index.html';
+  if (target === currentPage) {
+    link.classList.add('active');
+    link.setAttribute('aria-current', 'page');
+  } else {
+    link.removeAttribute('aria-current');
+  }
+});
+
+document.querySelectorAll('.mobile-nav a').forEach(link => link.addEventListener('click', () => {
+  mobileNav?.classList.remove('open');
+  mobileMenuBtn?.setAttribute('aria-expanded', 'false');
+}));
+
+document.querySelector('[data-toggle-mobile]')?.addEventListener('click', toggleMegaMenu);
+
+/* Mega Menu Toggle */
+const megaMenu = document.getElementById('megaMenu');
+const megaOverlay = document.getElementById('megaOverlay');
+const megaCloseBtn = document.getElementById('megaCloseBtn');
+
+function openMegaMenu() {
+  megaMenu?.classList.add('open');
+  megaOverlay?.classList.add('open');
+  megaMenu?.setAttribute('aria-hidden', 'false');
+  mobileMenuBtn?.setAttribute('aria-expanded', 'true');
+  mobileMenuBtn.textContent = 'Close';
+}
+function closeMegaMenu() {
+  megaMenu?.classList.remove('open');
+  megaOverlay?.classList.remove('open');
+  megaMenu?.setAttribute('aria-hidden', 'true');
+  mobileMenuBtn?.setAttribute('aria-expanded', 'false');
+  mobileMenuBtn.textContent = 'Menu';
+}
+function toggleMegaMenu() {
+  if (megaMenu?.classList.contains('open')) { closeMegaMenu(); } else { openMegaMenu(); }
+}
+
+megaCloseBtn?.addEventListener('click', closeMegaMenu);
+megaOverlay?.addEventListener('click', closeMegaMenu);
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMegaMenu(); });
+
+/* Highlight active page in mega menu */
+document.querySelectorAll('.mega-link').forEach(link => {
+  const href = (link.getAttribute('href') || '').replace('./', '');
+  const target = href.split('#')[0] || 'index.html';
+  if (target === currentPage) {
+    link.classList.add('active');
+    link.setAttribute('aria-current', 'page');
+  }
+});
+
+/* Dropdown menu toggle */
+const toggleMenu = (id) => document.getElementById(id)?.classList.toggle('open');
+document.querySelectorAll('[data-toggle]').forEach(btn => btn.addEventListener('click', e => {
+  e.stopPropagation();
+  toggleMenu(btn.dataset.toggle);
+}));
+document.addEventListener('click', () => document.querySelectorAll('.select-menu').forEach(m => m.classList.remove('open')));
+
+/* Global Selector Handlers */
+document.querySelectorAll('[data-lang]').forEach(b => b.onclick = () => {
+  const v = b.dataset.lang;
+  const el = document.getElementById('langValue');
+  if (el) el.textContent = v;
+  const mobileLang = document.getElementById('mobileLangValue');
+  if (mobileLang) mobileLang.textContent = v;
+});
+
+document.querySelectorAll('[data-currency]').forEach(b => b.onclick = () => {
+  const v = b.dataset.currency;
+  const el = document.getElementById('currencyValue');
+  if (el) el.textContent = v;
+  const mobileCurrency = document.getElementById('mobileCurrencyValue');
+  if (mobileCurrency) mobileCurrency.textContent = v;
+  const currencyHero = document.getElementById('currencyHero');
+  if (currencyHero) currencyHero.textContent = `${v} 148M`;
+  const currencyBadge = document.getElementById('currencyBadge');
+  if (currencyBadge) currencyBadge.textContent = v;
+  const exposureValue = document.getElementById('exposureValue');
+  if (exposureValue) exposureValue.textContent = `${v} 148M`;
+  
+  if (typeof updatePricing === 'function') {
+    currentCurrency = v;
+    updatePricing();
+  }
+});
+
+document.querySelectorAll('[data-measure]').forEach(b => b.onclick = () => {
+  const v = b.dataset.measure;
+  const el = document.getElementById('measureValue');
+  if (el) el.textContent = v;
+  
+  if (typeof updatePricing === 'function') {
+    updatePricing();
+  }
+});
+
+document.querySelectorAll('[data-region]').forEach(b => b.onclick = () => {
+  const v = b.dataset.region;
+  const el = document.getElementById('regionValue');
+  if (el) el.textContent = v;
+  const regionLabel = document.getElementById('regionLabel');
+  if (regionLabel) regionLabel.textContent = v;
+  const heroRegionLabel = document.getElementById('heroRegionLabel');
+  if (heroRegionLabel) heroRegionLabel.textContent = v;
+  const footerRegion = document.getElementById('footerRegionValue');
+  if (footerRegion) footerRegion.textContent = v;
+  const mobileRegion = document.getElementById('mobileRegionValue');
+  if (mobileRegion) mobileRegion.textContent = v;
+  
+  if (typeof updatePricing === 'function') {
+    updatePricing();
+  }
+});
+
+document.querySelectorAll('[data-footer-region]').forEach(b => b.onclick = () => {
+  const v = b.dataset.footerRegion;
+  const footerRegion = document.getElementById('footerRegionValue');
+  if (footerRegion) footerRegion.textContent = v;
+  const regionValue = document.getElementById('regionValue');
+  if (regionValue) regionValue.textContent = v;
+  const mobileRegion = document.getElementById('mobileRegionValue');
+  if (mobileRegion) mobileRegion.textContent = v;
+  
+  if (typeof updatePricing === 'function') {
+    updatePricing();
+  }
+});
+
+/* Modals */
+const openModal = (id) => { closeMegaMenu(); document.getElementById(id)?.classList.add('open'); };
+const closeModals = () => document.querySelectorAll('.modal').forEach(m => m.classList.remove('open'));
+document.querySelectorAll('[data-open-demo]').forEach(b => b.onclick = () => openModal(b.dataset.openDemo));
+document.querySelector('[data-open-preview]')?.addEventListener('click', () => openModal('previewModal'));
+document.querySelectorAll('[data-close-modal]').forEach(b => b.onclick = closeModals);
+document.querySelectorAll('.modal').forEach(m => m.addEventListener('click', e => {
+  if (e.target === m) closeModals();
+}));
+
+/* Assistant Drawer */
+const drawer = document.getElementById('assistantDrawer');
+const log = document.getElementById('assistantLog');
+const assistantTrigger = document.getElementById('assistantTrigger');
+if (assistantTrigger) {
+  assistantTrigger.onclick = () => drawer?.classList.toggle('open');
+}
+const assistantClose = document.getElementById('assistantClose');
+if (assistantClose) {
+  assistantClose.onclick = () => drawer?.classList.remove('open');
+}
+document.querySelectorAll('.assistant-prompt').forEach(btn => btn.onclick = () => {
+  const q = btn.textContent.trim();
+  if (typeof canned !== 'undefined' && canned[q]) {
+    log?.insertAdjacentHTML('beforeend', `<div class="chat-msg user">${q}</div><div class="chat-msg ai">${canned[q]}</div>`);
+  } else {
+    log?.insertAdjacentHTML('beforeend', `<div class="chat-msg user">${q}</div><div class="chat-msg ai">Please contact us for more details.</div>`);
+  }
+  if (log) log.scrollTop = log.scrollHeight;
+});
+
+
+
+/* ====== FAQ ACCORDION ====== */
+document.querySelectorAll('.faq-question').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const item = btn.closest('.faq-item');
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  });
+});
+
+/* Init pricing on load */
+updatePricing();
+</script>
+</body>
+</html>, rate: 1.35 },
   EUR: { symbol: '€', rate: 0.92 },
   GBP: { symbol: '£', rate: 0.78 }
 };
 
-let currentBilling = 'monthly';
+let currentBilling = 'annual';
 let currentCurrency = 'USD';
 
 function formatMoney(amount, cur) {
@@ -934,26 +1289,37 @@ function updatePricing() {
   const c = currencyMap[currentCurrency] || currencyMap.USD;
   document.querySelectorAll('.price-amount[data-price-monthly]').forEach(el => {
     const monthly = parseFloat(el.dataset.priceMonthly);
-    const annual = parseFloat(el.dataset.priceAnnual);
-    if (monthly === 0) return; // Free tier
-    const amount = currentBilling === 'annual' ? annual : monthly;
+    const annualMo = parseFloat(el.dataset.priceAnnualMo);
+    if (monthly === 0) return;
+    const amount = currentBilling === 'annual' ? annualMo : monthly;
     const val = Math.round(amount * c.rate);
     el.innerHTML = c.symbol + val.toLocaleString();
   });
   document.querySelectorAll('.period-label').forEach(el => {
-    el.textContent = currentBilling === 'annual' ? 'per year' : 'per month';
+    if (currentBilling === 'annual') {
+      const card = el.closest('.pricing-card');
+      const amtEl = card?.querySelector('.price-amount[data-price-annual-yr]');
+      if (amtEl) {
+        const yr = Math.round(parseFloat(amtEl.dataset.priceAnnualYr) * c.rate);
+        el.textContent = 'per month (billed ' + c.symbol + yr.toLocaleString() + '/yr)';
+      } else {
+        el.textContent = 'per month (billed annually)';
+      }
+    } else {
+      el.textContent = 'per month (billed monthly)';
+    }
   });
-  document.getElementById('billingSave').style.display = currentBilling === 'annual' ? 'inline-flex' : 'none';
-  // Enterprise starting guide
+  document.querySelectorAll('[data-plan-cta]').forEach(link => {
+    const plan = link.getAttribute('data-plan-cta');
+    link.setAttribute('href', 'https://app.vu-qc.com/register?plan=' + plan + '&billing=' + currentBilling);
+  });
+  const saveBadge = document.getElementById('billingSave');
+  if (saveBadge) saveBadge.style.display = currentBilling === 'annual' ? 'inline-flex' : 'none';
   const ep = document.querySelector('[data-enterprise-price]');
   if (ep) {
-    if (currentBilling === 'annual') {
-      const eVal = Math.round(162000 * c.rate);
-      ep.textContent = 'Starting from ' + c.symbol + eVal.toLocaleString() + '/yr';
-    } else {
-      const eVal = Math.round(15000 * c.rate);
-      ep.textContent = 'Starting from ' + c.symbol + eVal.toLocaleString() + '/mo';
-    }
+    const eMo = Math.round(5950 * c.rate);
+    const eYr = Math.round(65000 * c.rate);
+    ep.textContent = 'From ' + c.symbol + eMo.toLocaleString() + '/mo (' + c.symbol + eYr.toLocaleString() + '+/yr)';
   }
   updateROI();
 }

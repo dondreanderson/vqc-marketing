@@ -1549,3 +1549,15 @@
     transition: none !important;
   }
 }
+
+/* Unified 5-Tier Desktop Balance: Enterprise & Surety Partner spans 2 columns on 3-col desktop */
+@media (min-width: 1201px) {
+  .pricing-card.span-two-cols {
+    grid-column: span 2;
+  }
+  .pricing-card.span-two-cols .feature-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 24px;
+  }
+}
